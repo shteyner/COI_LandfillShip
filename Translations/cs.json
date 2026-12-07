@@ -1,0 +1,114 @@
+[
+	[
+		"LandfillShip.Ship__name",
+		"Loď pro zavážení T4"
+	],
+	[
+		"LandfillShip.Ship__desc",
+		"Sací bagr, který nakládá smíšenou vytěženou horninu ve svém zavážecím depu a vysypává ji do označení výsypu v oceánu podél pobřeží, čímž vytváří novou pevninu."
+	],
+	[
+		"LandfillShip.Hold__name",
+		"Zavážecí podpalubí"
+	],
+	[
+		"LandfillShip.Hold__desc",
+		"Jediné otevřené podpalubí lodi pro zavážení."
+	],
+	[
+		"LandfillShip.Depot__name",
+		"Zavážecí depo (8)"
+	],
+	[
+		"LandfillShip.Depot__desc",
+		"Vlastní depo lodi pro zavážení. Jeho otevřená skládka přijímá jakýkoli vytěžený sypký materiál jako smíšenou vytěženou horninu a skladovací věž na molu ji nakládá do lodi."
+	],
+	[
+		"LandfillShip.Yard__name",
+		"Zavážecí skládka"
+	],
+	[
+		"LandfillShip.Yard__desc",
+		"Otevřená skládka zavážecího depa, plněná výsypným ramenem na jejím vzdáleném konci."
+	],
+	[
+		"LandfillShip.RouteTitle",
+		"Trasa zavážení"
+	],
+	[
+		"LandfillShip.AllTowers",
+		"Všechny věže"
+	],
+	[
+		"LandfillShip.ZoneNone",
+		"Pobřežní trasa: čeká se na vhodnou oblast v oceánu"
+	],
+	[
+		"LandfillShip.Zone",
+		"Pobřežní oblast: ({0}, {1})"
+	],
+	[
+		"LandfillShip.DepartOnlyFull",
+		"Lodě pro zavážení vyplouvají pouze s plným nákladem."
+	],
+	[
+		"LandfillShip.Loading",
+		"Nakládání smíšené horniny: {0}/{1}"
+	],
+	[
+		"LandfillShip.NeedDesignation",
+		"Vytvořte vhodné označení výsypu v oceánu."
+	],
+	[
+		"LandfillShip.WaitingRetry",
+		"Čekání před dalším pokusem o navigaci."
+	],
+	[
+		"LandfillShip.Preparing",
+		"Příprava na zavážecí plavbu podél pobřeží."
+	],
+	[
+		"LandfillShip.SailingTo",
+		"Pluje do: {0}"
+	],
+	[
+		"LandfillShip.Dumping",
+		"Vysypávání podél pobřeží rychlostí {0}/s; zbývající náklad: {1}"
+	],
+	[
+		"LandfillShip.Stopped",
+		"Zastaveno: nelze dosáhnout pozice pro vysypávání (načtěte uloženou hru znovu a zkuste to znovu)."
+	],
+	[
+		"LandfillShip.DieselEmpty",
+		"Nafta došla; návrat do zavážecího depa k doplnění paliva."
+	],
+	[
+		"LandfillShip.DieselLow",
+		"Nízká zásoba nafty ({0}/{1}); návrat do zavážecího depa k doplnění paliva."
+	],
+	[
+		"LandfillShip.ZoneReservedBy",
+		"Vybraná oblast je již rezervována lodí pro zavážení č. {0}; volí se jiná oblast."
+	],
+	[
+		"LandfillShip.NoFreeZone",
+		"Žádná vhodná volná oblast výsypu v oceánu; čekání před dalším hledáním trasy."
+	],
+	[
+		"LandfillShip.RoutePassDone",
+		"Průjezd trasy v oblasti ({0}, {1}) dokončen; čeká se na další vhodnou volnou oblast podél pobřeží nebo směrem k moři."
+	],
+	[
+		"LandfillShip.ZoneTaken",
+		"Jiná loď pro zavážení rezervovala vybranou oblast; brzy bude zvolena jiná trasa."
+	],
+	[
+		"LandfillShip.NoWork",
+		"Žádná vhodná práce na vysypávání; čekání v zavážecím depu."
+	],
+	[
+		"LandfillShip.DumpingPaused",
+		"Vysypávání v oblasti ({0}, {1}) pozastaveno: {2}; zkouší se další oblast."
+	]
+]

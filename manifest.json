@@ -1,0 +1,14 @@
+{
+  "id": "LandfillShip",
+  "version": "0.1.0",
+  "display_name": "Landfill Ship",
+  "authors": [ "shteyner" ],
+  "description_short": "Dedicated landfill ship with a custom dredger model with a bow rainbow nozzle, coastline routing",
+  "description_long": "",
+  "min_game_version": "0.8.8",
+  "can_add_to_saved_game": true,
+  "can_remove_from_saved_game": false,
+  "primary_dlls": [ "0Harmony.dll", "LandfillShip.dll" ],
+  "primary_mod_class_name": "LandfillShip.LandfillShipMod",
+  "non_locking_dll_load": true
+}

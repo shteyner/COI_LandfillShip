@@ -1,0 +1,114 @@
+[
+	[
+		"LandfillShip.Ship__name",
+		"Nave da colmata T4"
+	],
+	[
+		"LandfillShip.Ship__desc",
+		"Draga che carica materiale misto estratto dal suo deposito di colmata e lo scarica nelle designazioni di scarico in mare lungo la costa, creando nuova terra."
+	],
+	[
+		"LandfillShip.Hold__name",
+		"Stiva da colmata"
+	],
+	[
+		"LandfillShip.Hold__desc",
+		"Unica stiva aperta della nave da colmata."
+	],
+	[
+		"LandfillShip.Depot__name",
+		"Deposito di colmata (8)"
+	],
+	[
+		"LandfillShip.Depot__desc",
+		"Deposito dedicato della nave da colmata. Il suo piazzale aperto accetta qualsiasi materiale sfuso estratto come materiale misto estratto, e una torre impilatrice sul molo lo carica sulla nave."
+	],
+	[
+		"LandfillShip.Yard__name",
+		"Piazzale di colmata"
+	],
+	[
+		"LandfillShip.Yard__desc",
+		"Piazzale di stoccaggio aperto del deposito di colmata, alimentato dal braccio di scarico all'estremità."
+	],
+	[
+		"LandfillShip.RouteTitle",
+		"Percorso di colmata"
+	],
+	[
+		"LandfillShip.AllTowers",
+		"Tutte le torri"
+	],
+	[
+		"LandfillShip.ZoneNone",
+		"Percorso costiero: in attesa di una zona marina valida"
+	],
+	[
+		"LandfillShip.Zone",
+		"Zona costiera: ({0}, {1})"
+	],
+	[
+		"LandfillShip.DepartOnlyFull",
+		"Le navi da colmata partono solo a pieno carico."
+	],
+	[
+		"LandfillShip.Loading",
+		"Caricamento materiale misto: {0}/{1}"
+	],
+	[
+		"LandfillShip.NeedDesignation",
+		"Crea una designazione di scarico valida in mare."
+	],
+	[
+		"LandfillShip.WaitingRetry",
+		"In attesa prima di un nuovo tentativo di navigazione."
+	],
+	[
+		"LandfillShip.Preparing",
+		"Preparazione di un viaggio di scarico lungo la costa."
+	],
+	[
+		"LandfillShip.SailingTo",
+		"In navigazione verso {0}"
+	],
+	[
+		"LandfillShip.Dumping",
+		"Scarico lungo la costa a {0}/s; carico rimanente: {1}"
+	],
+	[
+		"LandfillShip.Stopped",
+		"Fermo: impossibile raggiungere una posizione di scarico (ricarica il salvataggio per riprovare)."
+	],
+	[
+		"LandfillShip.DieselEmpty",
+		"Diesel esaurito; ritorno al deposito di colmata per il rifornimento."
+	],
+	[
+		"LandfillShip.DieselLow",
+		"Riserva di diesel bassa ({0}/{1}); ritorno al deposito di colmata per il rifornimento."
+	],
+	[
+		"LandfillShip.ZoneReservedBy",
+		"La zona scelta è già riservata dalla nave da colmata n. {0}; scelta di un'altra zona."
+	],
+	[
+		"LandfillShip.NoFreeZone",
+		"Nessuna zona di scarico marina valida e libera; attesa prima di una nuova ricerca del percorso."
+	],
+	[
+		"LandfillShip.RoutePassDone",
+		"Passaggio completato nella zona ({0}, {1}); in attesa della prossima zona valida e libera lungo la costa o verso il largo."
+	],
+	[
+		"LandfillShip.ZoneTaken",
+		"Un'altra nave da colmata ha riservato la zona scelta; a breve verrà scelto un altro percorso."
+	],
+	[
+		"LandfillShip.NoWork",
+		"Nessun lavoro di scarico possibile; in attesa al deposito di colmata."
+	],
+	[
+		"LandfillShip.DumpingPaused",
+		"Scarico in pausa nella zona ({0}, {1}): {2}; si prova la zona successiva."
+	]
+]

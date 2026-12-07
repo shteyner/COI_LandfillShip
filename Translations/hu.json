@@ -1,0 +1,114 @@
+[
+	[
+		"LandfillShip.Ship__name",
+		"Feltöltő hajó T4"
+	],
+	[
+		"LandfillShip.Ship__desc",
+		"Kotróhajó, amely a feltöltő depójában kibányászott vegyes anyagot rakodik be, és az óceánban, a part mentén kijelölt lerakási helyszíneken üríti ki, új szárazföldet hozva létre."
+	],
+	[
+		"LandfillShip.Hold__name",
+		"Feltöltő raktér"
+	],
+	[
+		"LandfillShip.Hold__desc",
+		"A feltöltő hajó egyetlen nyitott raktere."
+	],
+	[
+		"LandfillShip.Depot__name",
+		"Feltöltő depó (8)"
+	],
+	[
+		"LandfillShip.Depot__desc",
+		"A feltöltő hajó saját depója. Nyitott tárolóudvara bármilyen kibányászott ömlesztett anyagot kibányászott vegyes anyagként fogad, a mólón álló rakodó torony pedig a hajóba rakja."
+	],
+	[
+		"LandfillShip.Yard__name",
+		"Feltöltő udvar"
+	],
+	[
+		"LandfillShip.Yard__desc",
+		"A feltöltő depó nyitott tárolóudvara, amelyet a túlsó végén lévő ürítőgém tölt fel."
+	],
+	[
+		"LandfillShip.RouteTitle",
+		"Feltöltési útvonal"
+	],
+	[
+		"LandfillShip.AllTowers",
+		"Minden torony"
+	],
+	[
+		"LandfillShip.ZoneNone",
+		"Parti útvonal: megfelelő óceáni zónára vár"
+	],
+	[
+		"LandfillShip.Zone",
+		"Parti zóna: ({0}, {1})"
+	],
+	[
+		"LandfillShip.DepartOnlyFull",
+		"A feltöltő hajók csak teljes rakománnyal indulnak."
+	],
+	[
+		"LandfillShip.Loading",
+		"Vegyes anyag rakodása: {0}/{1}"
+	],
+	[
+		"LandfillShip.NeedDesignation",
+		"Jelölj ki megfelelő lerakási helyszínt az óceánban."
+	],
+	[
+		"LandfillShip.WaitingRetry",
+		"Várakozás az újabb navigációs kísérlet előtt."
+	],
+	[
+		"LandfillShip.Preparing",
+		"Felkészülés egy part menti lerakó útra."
+	],
+	[
+		"LandfillShip.SailingTo",
+		"Úton ide: {0}"
+	],
+	[
+		"LandfillShip.Dumping",
+		"Lerakás a part mentén {0}/mp sebességgel; hátralévő rakomány: {1}"
+	],
+	[
+		"LandfillShip.Stopped",
+		"Leállt: nem sikerült lerakási pozícióba jutni (töltsd be újra a mentést az újrapróbáláshoz)."
+	],
+	[
+		"LandfillShip.DieselEmpty",
+		"Elfogyott a dízel; visszatérés a feltöltő depóba tankolni."
+	],
+	[
+		"LandfillShip.DieselLow",
+		"Alacsony dízeltartalék ({0}/{1}); visszatérés a feltöltő depóba tankolni."
+	],
+	[
+		"LandfillShip.ZoneReservedBy",
+		"A kiválasztott zónát már lefoglalta a(z) {0}. számú feltöltő hajó; másik zóna választása."
+	],
+	[
+		"LandfillShip.NoFreeZone",
+		"Nincs megfelelő szabad óceáni lerakási zóna; várakozás az újabb útvonalkeresés előtt."
+	],
+	[
+		"LandfillShip.RoutePassDone",
+		"Az útvonal áthaladása a(z) ({0}, {1}) zónában befejeződött; várakozás a következő megfelelő szabad zónára a part mentén vagy a tenger felé."
+	],
+	[
+		"LandfillShip.ZoneTaken",
+		"Egy másik feltöltő hajó lefoglalta a kiválasztott zónát; hamarosan másik útvonal lesz kiválasztva."
+	],
+	[
+		"LandfillShip.NoWork",
+		"Nincs megfelelő lerakási munka; várakozás a feltöltő depónál."
+	],
+	[
+		"LandfillShip.DumpingPaused",
+		"Lerakás szüneteltetve a(z) ({0}, {1}) zónában: {2}; a következő zóna kipróbálása."
+	]
+]

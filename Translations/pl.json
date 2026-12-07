@@ -1,0 +1,114 @@
+[
+	[
+		"LandfillShip.Ship__name",
+		"Statek do zasypywania T4"
+	],
+	[
+		"LandfillShip.Ship__desc",
+		"Pogłębiarka, która ładuje mieszany urobek w swoim porcie zasypowym i wysypuje go w strefach wysypu w oceanie wzdłuż wybrzeża, tworząc nowy ląd."
+	],
+	[
+		"LandfillShip.Hold__name",
+		"Ładownia zasypowa"
+	],
+	[
+		"LandfillShip.Hold__desc",
+		"Jedyna otwarta ładownia statku do zasypywania."
+	],
+	[
+		"LandfillShip.Depot__name",
+		"Port zasypowy (8)"
+	],
+	[
+		"LandfillShip.Depot__desc",
+		"Własny port statku do zasypywania. Jego otwarty plac przyjmuje każdy wydobyty materiał sypki jako mieszany urobek, a zwałowarka na nabrzeżu ładuje go na statek."
+	],
+	[
+		"LandfillShip.Yard__name",
+		"Plac zasypowy"
+	],
+	[
+		"LandfillShip.Yard__desc",
+		"Otwarty plac składowy portu zasypowego, zasilany przez wysięgnik zrzutowy na jego końcu."
+	],
+	[
+		"LandfillShip.RouteTitle",
+		"Trasa zasypywania"
+	],
+	[
+		"LandfillShip.AllTowers",
+		"Wszystkie wieże"
+	],
+	[
+		"LandfillShip.ZoneNone",
+		"Trasa przybrzeżna: oczekiwanie na odpowiednią strefę w oceanie"
+	],
+	[
+		"LandfillShip.Zone",
+		"Strefa przybrzeżna: ({0}, {1})"
+	],
+	[
+		"LandfillShip.DepartOnlyFull",
+		"Statki do zasypywania wypływają tylko z pełnym ładunkiem."
+	],
+	[
+		"LandfillShip.Loading",
+		"Załadunek urobku: {0}/{1}"
+	],
+	[
+		"LandfillShip.NeedDesignation",
+		"Wyznacz odpowiednią strefę wysypu w oceanie."
+	],
+	[
+		"LandfillShip.WaitingRetry",
+		"Oczekiwanie przed kolejną próbą nawigacji."
+	],
+	[
+		"LandfillShip.Preparing",
+		"Przygotowanie do rejsu wysypowego wzdłuż wybrzeża."
+	],
+	[
+		"LandfillShip.SailingTo",
+		"Rejs do: {0}"
+	],
+	[
+		"LandfillShip.Dumping",
+		"Wysypywanie wzdłuż brzegu: {0}/s; pozostały ładunek: {1}"
+	],
+	[
+		"LandfillShip.Stopped",
+		"Zatrzymano: nie można dotrzeć do pozycji wysypu (wczytaj zapis ponownie, aby spróbować jeszcze raz)."
+	],
+	[
+		"LandfillShip.DieselEmpty",
+		"Wyczerpano olej napędowy; powrót do portu zasypowego po paliwo."
+	],
+	[
+		"LandfillShip.DieselLow",
+		"Niski zapas oleju napędowego ({0}/{1}); powrót do portu zasypowego po paliwo."
+	],
+	[
+		"LandfillShip.ZoneReservedBy",
+		"Wybrana strefa jest już zarezerwowana przez statek do zasypywania nr {0}; wybieranie innej strefy."
+	],
+	[
+		"LandfillShip.NoFreeZone",
+		"Brak odpowiedniej wolnej strefy wysypu w oceanie; oczekiwanie przed kolejnym wyszukiwaniem trasy."
+	],
+	[
+		"LandfillShip.RoutePassDone",
+		"Przejście trasy w strefie ({0}, {1}) zakończone; oczekiwanie na kolejną odpowiednią wolną strefę wzdłuż brzegu lub dalej w morze."
+	],
+	[
+		"LandfillShip.ZoneTaken",
+		"Inny statek do zasypywania zarezerwował wybraną strefę; wkrótce zostanie wybrana inna trasa."
+	],
+	[
+		"LandfillShip.NoWork",
+		"Brak odpowiedniej pracy przy wysypywaniu; oczekiwanie w porcie zasypowym."
+	],
+	[
+		"LandfillShip.DumpingPaused",
+		"Wysypywanie w strefie ({0}, {1}) wstrzymane: {2}; próba następnej strefy."
+	]
+]

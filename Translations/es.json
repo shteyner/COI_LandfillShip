@@ -1,0 +1,114 @@
+[
+	[
+		"LandfillShip.Ship__name",
+		"Buque de relleno T4"
+	],
+	[
+		"LandfillShip.Ship__desc",
+		"Draga que carga material minado mezclado en su depósito de relleno y lo vierte en los lugares de vertido del océano a lo largo de la costa, creando tierra nueva."
+	],
+	[
+		"LandfillShip.Hold__name",
+		"Bodega de relleno"
+	],
+	[
+		"LandfillShip.Hold__desc",
+		"Bodega abierta única del buque de relleno."
+	],
+	[
+		"LandfillShip.Depot__name",
+		"Depósito de relleno (8)"
+	],
+	[
+		"LandfillShip.Depot__desc",
+		"Depósito propio del buque de relleno. Su patio abierto acepta cualquier material a granel extraído como material minado mezclado, y una torre apiladora en el muelle lo carga en el buque."
+	],
+	[
+		"LandfillShip.Yard__name",
+		"Patio de relleno"
+	],
+	[
+		"LandfillShip.Yard__desc",
+		"Patio de almacenamiento abierto del depósito de relleno, alimentado por la pluma de descarga en su extremo."
+	],
+	[
+		"LandfillShip.RouteTitle",
+		"Ruta de relleno"
+	],
+	[
+		"LandfillShip.AllTowers",
+		"Todas las torres"
+	],
+	[
+		"LandfillShip.ZoneNone",
+		"Ruta costera: esperando una zona oceánica válida"
+	],
+	[
+		"LandfillShip.Zone",
+		"Zona costera: ({0}, {1})"
+	],
+	[
+		"LandfillShip.DepartOnlyFull",
+		"Los buques de relleno solo zarpan con la carga completa."
+	],
+	[
+		"LandfillShip.Loading",
+		"Cargando material mezclado: {0}/{1}"
+	],
+	[
+		"LandfillShip.NeedDesignation",
+		"Crea un lugar de vertido válido en el océano."
+	],
+	[
+		"LandfillShip.WaitingRetry",
+		"Esperando antes de otro intento de navegación."
+	],
+	[
+		"LandfillShip.Preparing",
+		"Preparando un viaje de vertido costero."
+	],
+	[
+		"LandfillShip.SailingTo",
+		"Navegando a {0}"
+	],
+	[
+		"LandfillShip.Dumping",
+		"Vertiendo a lo largo de la costa a {0}/s; carga restante: {1}"
+	],
+	[
+		"LandfillShip.Stopped",
+		"Detenido: no se pudo alcanzar una posición de vertido (vuelve a cargar la partida para reintentarlo)."
+	],
+	[
+		"LandfillShip.DieselEmpty",
+		"Diésel agotado; volviendo al depósito de relleno para repostar."
+	],
+	[
+		"LandfillShip.DieselLow",
+		"Reserva de diésel baja ({0}/{1}); volviendo al depósito de relleno para repostar."
+	],
+	[
+		"LandfillShip.ZoneReservedBy",
+		"La zona seleccionada ya está reservada por el buque de relleno n.º {0}; eligiendo otra zona."
+	],
+	[
+		"LandfillShip.NoFreeZone",
+		"No hay ninguna zona de vertido oceánica válida y libre; esperando antes de buscar otra ruta."
+	],
+	[
+		"LandfillShip.RoutePassDone",
+		"Pasada de la ruta completada en la zona ({0}, {1}); esperando la siguiente zona válida y libre a lo largo de la costa o mar adentro."
+	],
+	[
+		"LandfillShip.ZoneTaken",
+		"Otro buque de relleno reservó la zona seleccionada; se elegirá otra ruta en breve."
+	],
+	[
+		"LandfillShip.NoWork",
+		"No hay trabajo de vertido posible; esperando en el depósito de relleno."
+	],
+	[
+		"LandfillShip.DumpingPaused",
+		"Vertido en pausa en la zona ({0}, {1}): {2}; probando la siguiente zona."
+	]
+]

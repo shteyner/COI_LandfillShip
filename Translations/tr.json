@@ -1,0 +1,114 @@
+[
+	[
+		"LandfillShip.Ship__name",
+		"Dolgu gemisi T4"
+	],
+	[
+		"LandfillShip.Ship__desc",
+		"Dolgu deposundan karışık maden malzemesi yükleyen ve bunu kıyı boyunca okyanustaki boşaltma noktalarına dökerek yeni kara oluşturan tarak gemisi."
+	],
+	[
+		"LandfillShip.Hold__name",
+		"Dolgu ambarı"
+	],
+	[
+		"LandfillShip.Hold__desc",
+		"Dolgu gemisinin tek açık ambarı."
+	],
+	[
+		"LandfillShip.Depot__name",
+		"Dolgu deposu (8)"
+	],
+	[
+		"LandfillShip.Depot__desc",
+		"Dolgu gemisine özel depo. Açık stok sahası, çıkarılan her türlü dökme malzemeyi karışık maden malzemesi olarak kabul eder ve iskeledeki istifleme kulesi bunu gemiye yükler."
+	],
+	[
+		"LandfillShip.Yard__name",
+		"Dolgu sahası"
+	],
+	[
+		"LandfillShip.Yard__desc",
+		"Dolgu deposunun açık stok sahası; uzak ucundaki boşaltma bomu ile doldurulur."
+	],
+	[
+		"LandfillShip.RouteTitle",
+		"Dolgu rotası"
+	],
+	[
+		"LandfillShip.AllTowers",
+		"Tüm kuleler"
+	],
+	[
+		"LandfillShip.ZoneNone",
+		"Kıyı rotası: uygun bir okyanus bölgesi bekleniyor"
+	],
+	[
+		"LandfillShip.Zone",
+		"Kıyı bölgesi: ({0}, {1})"
+	],
+	[
+		"LandfillShip.DepartOnlyFull",
+		"Dolgu gemileri yalnızca tam yükle ayrılır."
+	],
+	[
+		"LandfillShip.Loading",
+		"Karışık malzeme yükleniyor: {0}/{1}"
+	],
+	[
+		"LandfillShip.NeedDesignation",
+		"Okyanusta uygun bir boşaltma noktası belirleyin."
+	],
+	[
+		"LandfillShip.WaitingRetry",
+		"Yeni bir seyir denemesinden önce bekleniyor."
+	],
+	[
+		"LandfillShip.Preparing",
+		"Kıyı boyunca döküm seferine hazırlanılıyor."
+	],
+	[
+		"LandfillShip.SailingTo",
+		"Hedef: {0}"
+	],
+	[
+		"LandfillShip.Dumping",
+		"Kıyı boyunca {0}/sn hızla dökülüyor; kalan yük: {1}"
+	],
+	[
+		"LandfillShip.Stopped",
+		"Durduruldu: döküm yapılacak bir konuma ulaşılamadı (yeniden denemek için kaydı tekrar yükleyin)."
+	],
+	[
+		"LandfillShip.DieselEmpty",
+		"Dizel bitti; yakıt ikmali için dolgu deposuna dönülüyor."
+	],
+	[
+		"LandfillShip.DieselLow",
+		"Dizel rezervi düşük ({0}/{1}); yakıt ikmali için dolgu deposuna dönülüyor."
+	],
+	[
+		"LandfillShip.ZoneReservedBy",
+		"Seçilen bölge zaten {0} numaralı dolgu gemisi tarafından ayrılmış; başka bir bölge seçiliyor."
+	],
+	[
+		"LandfillShip.NoFreeZone",
+		"Uygun boş bir okyanus döküm bölgesi yok; yeni rota aramasından önce bekleniyor."
+	],
+	[
+		"LandfillShip.RoutePassDone",
+		"({0}, {1}) bölgesinde rota geçişi tamamlandı; kıyı boyunca veya açık denize doğru bir sonraki uygun boş bölge bekleniyor."
+	],
+	[
+		"LandfillShip.ZoneTaken",
+		"Başka bir dolgu gemisi seçilen bölgeyi ayırdı; kısa süre içinde başka bir rota seçilecek."
+	],
+	[
+		"LandfillShip.NoWork",
+		"Uygun döküm işi yok; dolgu deposunda bekleniyor."
+	],
+	[
+		"LandfillShip.DumpingPaused",
+		"({0}, {1}) bölgesinde döküm duraklatıldı: {2}; sonraki bölge deneniyor."
+	]
+]

@@ -1,0 +1,114 @@
+[
+	[
+		"LandfillShip.Ship__name",
+		"Navire de remblai T4"
+	],
+	[
+		"LandfillShip.Ship__desc",
+		"Drague qui charge des matériaux miniers mixtes à son dépôt de remblai et les déverse dans les zones de déversement en mer le long de la côte, créant de nouvelles terres."
+	],
+	[
+		"LandfillShip.Hold__name",
+		"Cale de remblai"
+	],
+	[
+		"LandfillShip.Hold__desc",
+		"Cale ouverte unique du navire de remblai."
+	],
+	[
+		"LandfillShip.Depot__name",
+		"Dépôt de remblai (8)"
+	],
+	[
+		"LandfillShip.Depot__desc",
+		"Dépôt dédié au navire de remblai. Son aire de stockage ouverte accepte tout matériau en vrac extrait comme matériaux miniers mixtes, et une tour de déversement sur la jetée le charge dans le navire."
+	],
+	[
+		"LandfillShip.Yard__name",
+		"Aire de remblai"
+	],
+	[
+		"LandfillShip.Yard__desc",
+		"Aire de stockage ouverte du dépôt de remblai, alimentée par la flèche de déversement à son extrémité."
+	],
+	[
+		"LandfillShip.RouteTitle",
+		"Itinéraire de remblai"
+	],
+	[
+		"LandfillShip.AllTowers",
+		"Toutes les tours"
+	],
+	[
+		"LandfillShip.ZoneNone",
+		"Itinéraire côtier : en attente d'une zone marine valide"
+	],
+	[
+		"LandfillShip.Zone",
+		"Zone côtière : ({0}, {1})"
+	],
+	[
+		"LandfillShip.DepartOnlyFull",
+		"Les navires de remblai ne partent qu'avec une cargaison complète."
+	],
+	[
+		"LandfillShip.Loading",
+		"Chargement des matériaux mixtes : {0}/{1}"
+	],
+	[
+		"LandfillShip.NeedDesignation",
+		"Créez une zone de déversement en mer valide."
+	],
+	[
+		"LandfillShip.WaitingRetry",
+		"En attente avant une nouvelle tentative de navigation."
+	],
+	[
+		"LandfillShip.Preparing",
+		"Préparation d'un voyage de déversement le long de la côte."
+	],
+	[
+		"LandfillShip.SailingTo",
+		"En route vers {0}"
+	],
+	[
+		"LandfillShip.Dumping",
+		"Déversement le long de la côte à {0}/s ; cargaison restante : {1}"
+	],
+	[
+		"LandfillShip.Stopped",
+		"Arrêté : impossible d'atteindre une position de déversement (rechargez la sauvegarde pour réessayer)."
+	],
+	[
+		"LandfillShip.DieselEmpty",
+		"Diesel épuisé ; retour au dépôt de remblai pour faire le plein."
+	],
+	[
+		"LandfillShip.DieselLow",
+		"Réserve de diesel faible ({0}/{1}) ; retour au dépôt de remblai pour faire le plein."
+	],
+	[
+		"LandfillShip.ZoneReservedBy",
+		"La zone choisie est déjà réservée par le navire de remblai n°{0} ; choix d'une autre zone."
+	],
+	[
+		"LandfillShip.NoFreeZone",
+		"Aucune zone de déversement en mer libre et valide ; attente avant une nouvelle recherche d'itinéraire."
+	],
+	[
+		"LandfillShip.RoutePassDone",
+		"Passage terminé dans la zone ({0}, {1}) ; attente de la prochaine zone libre et valide le long de la côte ou vers le large."
+	],
+	[
+		"LandfillShip.ZoneTaken",
+		"Un autre navire de remblai a réservé la zone choisie ; un autre itinéraire sera choisi sous peu."
+	],
+	[
+		"LandfillShip.NoWork",
+		"Aucun travail de déversement possible ; attente au dépôt de remblai."
+	],
+	[
+		"LandfillShip.DumpingPaused",
+		"Déversement suspendu dans la zone ({0}, {1}) : {2} ; essai de la zone suivante."
+	]
+]

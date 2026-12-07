@@ -1,0 +1,21 @@
+Captain of Industry Open License (COI-Open)
+Version 1.0
+
+Copyright (c) 2026 shteyner
+
+This License applies to all files distributed with this notice, including code, artwork, graphics, icons, images, models, textures, audio, documentation, configuration files, and other materials (the “Work”). The Work may be used only in connection with Captain of Industry™ (the “Game”), the video game published by MaFi Games (https://coigame.com), including its official updates, expansions, and downloadable content, as permitted by this License and the Captain of Industry Modding Policy (https://coigame.com/Legal/Modding-Policy).
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of the Work to use, copy, modify, merge, publish, distribute, and create derivative works of the Work and modified versions of the Work, subject to the following conditions:
+
+1. The Work, modified versions of the Work, and any material derived from the Work may not be used or distributed in any other game, software product, standalone asset pack, or unrelated project.
+2. Any modified version of the Work or material derived from the Work must remain under this License.
+3. Use of the Work must comply with the Captain of Industry Modding Policy. This License does not grant any rights in Captain of Industry™, MaFi Games’ trademarks, game code, game assets, or other intellectual property.
+4. The above copyright notice, this permission notice, and credit to the original author must be included in all copies or substantial portions of the Work, including any community maintenance release.
+
+THE WORK IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
+
+Full text: https://coigame.com/Legal/CoI-Open
+
+---
+
+Third-party: 0Harmony.dll (Harmony by Andreas Pardeike) is not part of the Work; it is distributed under its own MIT License (0Harmony.LICENSE.txt).

@@ -1,0 +1,114 @@
+[
+	[
+		"LandfillShip.Ship__name",
+		"Navio de aterro T4"
+	],
+	[
+		"LandfillShip.Ship__desc",
+		"Draga que carrega material extraído misto em seu depósito de aterro e o despeja nas designações de despejo no oceano ao longo da costa, criando novas terras."
+	],
+	[
+		"LandfillShip.Hold__name",
+		"Porão de aterro"
+	],
+	[
+		"LandfillShip.Hold__desc",
+		"Porão aberto único do navio de aterro."
+	],
+	[
+		"LandfillShip.Depot__name",
+		"Depósito de aterro (8)"
+	],
+	[
+		"LandfillShip.Depot__desc",
+		"Depósito exclusivo do navio de aterro. Seu pátio aberto aceita qualquer material a granel extraído como material extraído misto, e uma torre empilhadora no píer o carrega no navio."
+	],
+	[
+		"LandfillShip.Yard__name",
+		"Pátio de aterro"
+	],
+	[
+		"LandfillShip.Yard__desc",
+		"Pátio de armazenamento aberto do depósito de aterro, abastecido pela lança de descarga em sua extremidade."
+	],
+	[
+		"LandfillShip.RouteTitle",
+		"Rota de aterro"
+	],
+	[
+		"LandfillShip.AllTowers",
+		"Todas as torres"
+	],
+	[
+		"LandfillShip.ZoneNone",
+		"Rota costeira: aguardando uma zona oceânica válida"
+	],
+	[
+		"LandfillShip.Zone",
+		"Zona costeira: ({0}, {1})"
+	],
+	[
+		"LandfillShip.DepartOnlyFull",
+		"Navios de aterro só partem com a carga completa."
+	],
+	[
+		"LandfillShip.Loading",
+		"Carregando material misto: {0}/{1}"
+	],
+	[
+		"LandfillShip.NeedDesignation",
+		"Crie uma designação de despejo válida no oceano."
+	],
+	[
+		"LandfillShip.WaitingRetry",
+		"Aguardando antes de outra tentativa de navegação."
+	],
+	[
+		"LandfillShip.Preparing",
+		"Preparando uma viagem de despejo costeiro."
+	],
+	[
+		"LandfillShip.SailingTo",
+		"Navegando para {0}"
+	],
+	[
+		"LandfillShip.Dumping",
+		"Despejando ao longo da costa a {0}/s; carga restante: {1}"
+	],
+	[
+		"LandfillShip.Stopped",
+		"Parado: não foi possível alcançar uma posição de despejo (recarregue o jogo salvo para tentar novamente)."
+	],
+	[
+		"LandfillShip.DieselEmpty",
+		"Diesel esgotado; voltando ao depósito de aterro para reabastecer."
+	],
+	[
+		"LandfillShip.DieselLow",
+		"Reserva de diesel baixa ({0}/{1}); voltando ao depósito de aterro para reabastecer."
+	],
+	[
+		"LandfillShip.ZoneReservedBy",
+		"A zona selecionada já está reservada pelo navio de aterro nº {0}; escolhendo outra zona."
+	],
+	[
+		"LandfillShip.NoFreeZone",
+		"Nenhuma zona de despejo oceânica válida e livre; aguardando antes de buscar outra rota."
+	],
+	[
+		"LandfillShip.RoutePassDone",
+		"Passagem da rota concluída na zona ({0}, {1}); aguardando a próxima zona válida e livre ao longo da costa ou mar adentro."
+	],
+	[
+		"LandfillShip.ZoneTaken",
+		"Outro navio de aterro reservou a zona selecionada; outra rota será escolhida em breve."
+	],
+	[
+		"LandfillShip.NoWork",
+		"Nenhum trabalho de despejo possível; aguardando no depósito de aterro."
+	],
+	[
+		"LandfillShip.DumpingPaused",
+		"Despejo pausado na zona ({0}, {1}): {2}; tentando a próxima zona."
+	]
+]

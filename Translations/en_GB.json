@@ -1,0 +1,114 @@
+[
+	[
+		"LandfillShip.Ship__name",
+		"Landfill ship T4"
+	],
+	[
+		"LandfillShip.Ship__desc",
+		"Dredger that carries mixed mined material from its landfill depot and dumps it at ocean dumping designations along the coast, creating new land."
+	],
+	[
+		"LandfillShip.Hold__name",
+		"Landfill hold"
+	],
+	[
+		"LandfillShip.Hold__desc",
+		"Single open hold of the landfill ship."
+	],
+	[
+		"LandfillShip.Depot__name",
+		"Landfill depot (8)"
+	],
+	[
+		"LandfillShip.Depot__desc",
+		"Dedicated depot of the landfill ship. Its open yard accepts any mined loose material as mixed mined material, and a stacker tower on the pier loads it into the ship."
+	],
+	[
+		"LandfillShip.Yard__name",
+		"Landfill yard"
+	],
+	[
+		"LandfillShip.Yard__desc",
+		"Open storage yard of the landfill depot, fed by the discharge boom at its far end."
+	],
+	[
+		"LandfillShip.RouteTitle",
+		"Landfill dumping route"
+	],
+	[
+		"LandfillShip.AllTowers",
+		"All towers"
+	],
+	[
+		"LandfillShip.ZoneNone",
+		"Coastline route: waiting for an eligible ocean zone"
+	],
+	[
+		"LandfillShip.Zone",
+		"Coastline zone: ({0}, {1})"
+	],
+	[
+		"LandfillShip.DepartOnlyFull",
+		"Landfill ships depart only at full cargo capacity."
+	],
+	[
+		"LandfillShip.Loading",
+		"Loading mixed material: {0}/{1}"
+	],
+	[
+		"LandfillShip.NeedDesignation",
+		"Create an eligible ocean dumping designation."
+	],
+	[
+		"LandfillShip.WaitingRetry",
+		"Waiting before another navigation attempt."
+	],
+	[
+		"LandfillShip.Preparing",
+		"Preparing for a coastline dumping journey."
+	],
+	[
+		"LandfillShip.SailingTo",
+		"Sailing to {0}"
+	],
+	[
+		"LandfillShip.Dumping",
+		"Dumping along the shore at {0}/s; cargo remaining: {1}"
+	],
+	[
+		"LandfillShip.Stopped",
+		"Stopped: could not reach a position to dump from (reload the save to retry)."
+	],
+	[
+		"LandfillShip.DieselEmpty",
+		"Diesel exhausted; returning to the landfill depot for refuelling."
+	],
+	[
+		"LandfillShip.DieselLow",
+		"Low diesel reserve ({0}/{1}); returning to the landfill depot for refuelling."
+	],
+	[
+		"LandfillShip.ZoneReservedBy",
+		"Selected zone is already reserved by landfill ship #{0}; choosing another zone."
+	],
+	[
+		"LandfillShip.NoFreeZone",
+		"No eligible unreserved ocean dumping zone; waiting before another route search."
+	],
+	[
+		"LandfillShip.RoutePassDone",
+		"Route pass complete at zone ({0}, {1}); waiting for the next eligible unreserved alongshore or seaward zone."
+	],
+	[
+		"LandfillShip.ZoneTaken",
+		"Another landfill ship reserved the selected zone; choosing another route shortly."
+	],
+	[
+		"LandfillShip.NoWork",
+		"No eligible dumping work; waiting at the landfill depot."
+	],
+	[
+		"LandfillShip.DumpingPaused",
+		"Dumping paused at zone ({0}, {1}): {2}; trying the next zone."
+	]
+]

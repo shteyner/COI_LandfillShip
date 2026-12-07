@@ -1,0 +1,114 @@
+[
+	[
+		"LandfillShip.Ship__name",
+		"Opspuitschip T4"
+	],
+	[
+		"LandfillShip.Ship__desc",
+		"Baggerschip dat gemengd afgegraven materiaal laadt bij zijn opspuitdepot en het stort op stortplaatsen in de oceaan langs de kust, waardoor nieuw land ontstaat."
+	],
+	[
+		"LandfillShip.Hold__name",
+		"Opspuitruim"
+	],
+	[
+		"LandfillShip.Hold__desc",
+		"Enkel open laadruim van het opspuitschip."
+	],
+	[
+		"LandfillShip.Depot__name",
+		"Opspuitdepot (8)"
+	],
+	[
+		"LandfillShip.Depot__desc",
+		"Eigen depot van het opspuitschip. Het open opslagterrein neemt elk afgegraven bulkmateriaal aan als gemengd afgegraven materiaal, en een stapeltoren op de pier laadt het in het schip."
+	],
+	[
+		"LandfillShip.Yard__name",
+		"Opspuitterrein"
+	],
+	[
+		"LandfillShip.Yard__desc",
+		"Open opslagterrein van het opspuitdepot, gevuld door de losgiek aan het uiteinde."
+	],
+	[
+		"LandfillShip.RouteTitle",
+		"Opspuitroute"
+	],
+	[
+		"LandfillShip.AllTowers",
+		"Alle torens"
+	],
+	[
+		"LandfillShip.ZoneNone",
+		"Kustroute: wachten op een geschikte oceaanzone"
+	],
+	[
+		"LandfillShip.Zone",
+		"Kustzone: ({0}, {1})"
+	],
+	[
+		"LandfillShip.DepartOnlyFull",
+		"Opspuitschepen vertrekken alleen met een volle lading."
+	],
+	[
+		"LandfillShip.Loading",
+		"Gemengd materiaal laden: {0}/{1}"
+	],
+	[
+		"LandfillShip.NeedDesignation",
+		"Maak een geschikte stortplaats in de oceaan aan."
+	],
+	[
+		"LandfillShip.WaitingRetry",
+		"Wachten voor een nieuwe navigatiepoging."
+	],
+	[
+		"LandfillShip.Preparing",
+		"Voorbereiden op een stortreis langs de kust."
+	],
+	[
+		"LandfillShip.SailingTo",
+		"Onderweg naar {0}"
+	],
+	[
+		"LandfillShip.Dumping",
+		"Storten langs de kust met {0}/s; resterende lading: {1}"
+	],
+	[
+		"LandfillShip.Stopped",
+		"Gestopt: kon geen positie bereiken om te storten (laad het spel opnieuw om het opnieuw te proberen)."
+	],
+	[
+		"LandfillShip.DieselEmpty",
+		"Diesel op; terug naar het opspuitdepot om te tanken."
+	],
+	[
+		"LandfillShip.DieselLow",
+		"Weinig diesel ({0}/{1}); terug naar het opspuitdepot om te tanken."
+	],
+	[
+		"LandfillShip.ZoneReservedBy",
+		"De gekozen zone is al gereserveerd door opspuitschip #{0}; er wordt een andere zone gekozen."
+	],
+	[
+		"LandfillShip.NoFreeZone",
+		"Geen geschikte vrije stortzone in de oceaan; wachten voor een nieuwe routezoektocht."
+	],
+	[
+		"LandfillShip.RoutePassDone",
+		"Routedoorgang in zone ({0}, {1}) voltooid; wachten op de volgende geschikte vrije zone langs de kust of zeewaarts."
+	],
+	[
+		"LandfillShip.ZoneTaken",
+		"Een ander opspuitschip heeft de gekozen zone gereserveerd; binnenkort wordt een andere route gekozen."
+	],
+	[
+		"LandfillShip.NoWork",
+		"Geen geschikt stortwerk; wachten bij het opspuitdepot."
+	],
+	[
+		"LandfillShip.DumpingPaused",
+		"Storten gepauzeerd in zone ({0}, {1}): {2}; de volgende zone wordt geprobeerd."
+	]
+]

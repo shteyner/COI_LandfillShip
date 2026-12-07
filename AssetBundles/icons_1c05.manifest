@@ -1,0 +1,22 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.0.66f1
+CRC: 1435620463
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: a127c0c11ad08bdc5ca240c051c2cbde
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5527383dc91eba37123fc67ad6efaa19
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 8de787f87ffd0b04fa319fcd302d7438
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/LandfillShip/Icons/LandfillYard.png
+- Assets/LandfillShip/Icons/LandfillDepot.png
+Dependencies: []

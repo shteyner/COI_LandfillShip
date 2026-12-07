@@ -1,0 +1,114 @@
+[
+	[
+		"LandfillShip.Ship__name",
+		"Vaixell de rebliment T4"
+	],
+	[
+		"LandfillShip.Ship__desc",
+		"Draga que carrega material extret barrejat al seu moll de rebliment i l'aboca a les designacions d'abocament de l'oceà al llarg de la costa, creant terra nova."
+	],
+	[
+		"LandfillShip.Hold__name",
+		"Bodega de rebliment"
+	],
+	[
+		"LandfillShip.Hold__desc",
+		"Bodega oberta única del vaixell de rebliment."
+	],
+	[
+		"LandfillShip.Depot__name",
+		"Moll de rebliment (8)"
+	],
+	[
+		"LandfillShip.Depot__desc",
+		"Moll propi del vaixell de rebliment. El seu pati obert accepta qualsevol material solt extret com a material extret barrejat, i una torre apiladora al moll el carrega al vaixell."
+	],
+	[
+		"LandfillShip.Yard__name",
+		"Pati de rebliment"
+	],
+	[
+		"LandfillShip.Yard__desc",
+		"Pati d'emmagatzematge obert del moll de rebliment, alimentat per la ploma de descàrrega al seu extrem."
+	],
+	[
+		"LandfillShip.RouteTitle",
+		"Ruta de rebliment"
+	],
+	[
+		"LandfillShip.AllTowers",
+		"Totes les torres"
+	],
+	[
+		"LandfillShip.ZoneNone",
+		"Ruta costanera: esperant una zona oceànica vàlida"
+	],
+	[
+		"LandfillShip.Zone",
+		"Zona costanera: ({0}, {1})"
+	],
+	[
+		"LandfillShip.DepartOnlyFull",
+		"Els vaixells de rebliment només salpen amb la càrrega completa."
+	],
+	[
+		"LandfillShip.Loading",
+		"Carregant material barrejat: {0}/{1}"
+	],
+	[
+		"LandfillShip.NeedDesignation",
+		"Crea una designació d'abocament vàlida a l'oceà."
+	],
+	[
+		"LandfillShip.WaitingRetry",
+		"Esperant abans d'un altre intent de navegació."
+	],
+	[
+		"LandfillShip.Preparing",
+		"Preparant un viatge d'abocament costaner."
+	],
+	[
+		"LandfillShip.SailingTo",
+		"Navegant cap a {0}"
+	],
+	[
+		"LandfillShip.Dumping",
+		"Abocant al llarg de la costa a {0}/s; càrrega restant: {1}"
+	],
+	[
+		"LandfillShip.Stopped",
+		"Aturat: no s'ha pogut arribar a una posició d'abocament (torna a carregar la partida per reintentar-ho)."
+	],
+	[
+		"LandfillShip.DieselEmpty",
+		"Gasoil esgotat; tornant al moll de rebliment per repostar."
+	],
+	[
+		"LandfillShip.DieselLow",
+		"Reserva de gasoil baixa ({0}/{1}); tornant al moll de rebliment per repostar."
+	],
+	[
+		"LandfillShip.ZoneReservedBy",
+		"La zona seleccionada ja està reservada pel vaixell de rebliment núm. {0}; triant una altra zona."
+	],
+	[
+		"LandfillShip.NoFreeZone",
+		"No hi ha cap zona d'abocament oceànica vàlida i lliure; esperant abans de cercar una altra ruta."
+	],
+	[
+		"LandfillShip.RoutePassDone",
+		"Passada de la ruta completada a la zona ({0}, {1}); esperant la següent zona vàlida i lliure al llarg de la costa o mar endins."
+	],
+	[
+		"LandfillShip.ZoneTaken",
+		"Un altre vaixell de rebliment ha reservat la zona seleccionada; aviat es triarà una altra ruta."
+	],
+	[
+		"LandfillShip.NoWork",
+		"No hi ha feina d'abocament possible; esperant al moll de rebliment."
+	],
+	[
+		"LandfillShip.DumpingPaused",
+		"Abocament en pausa a la zona ({0}, {1}): {2}; provant la zona següent."
+	]
+]

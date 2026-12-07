@@ -1,0 +1,114 @@
+[
+	[
+		"LandfillShip.Ship__name",
+		"Utfyllingsskip T4"
+	],
+	[
+		"LandfillShip.Ship__desc",
+		"Mudderskip som laster blandet utvunnet materiale ved utfyllingsdepotet sitt og dumper det i dumpingområder i havet langs kysten, slik at nytt land skapes."
+	],
+	[
+		"LandfillShip.Hold__name",
+		"Utfyllingslasterom"
+	],
+	[
+		"LandfillShip.Hold__desc",
+		"Utfyllingsskipets eneste åpne lasterom."
+	],
+	[
+		"LandfillShip.Depot__name",
+		"Utfyllingsdepot (8)"
+	],
+	[
+		"LandfillShip.Depot__desc",
+		"Utfyllingsskipets eget depot. Den åpne lagerplassen tar imot alt utvunnet løsmateriale som blandet utvunnet materiale, og et stablingstårn på brygga laster det inn i skipet."
+	],
+	[
+		"LandfillShip.Yard__name",
+		"Utfyllingslager"
+	],
+	[
+		"LandfillShip.Yard__desc",
+		"Åpen lagerplass for utfyllingsdepotet, fylt av utmatingsbommen i den ytterste enden."
+	],
+	[
+		"LandfillShip.RouteTitle",
+		"Utfyllingsrute"
+	],
+	[
+		"LandfillShip.AllTowers",
+		"Alle tårn"
+	],
+	[
+		"LandfillShip.ZoneNone",
+		"Kystrute: venter på en egnet havsone"
+	],
+	[
+		"LandfillShip.Zone",
+		"Kystsone: ({0}, {1})"
+	],
+	[
+		"LandfillShip.DepartOnlyFull",
+		"Utfyllingsskip går bare fra kai med full last."
+	],
+	[
+		"LandfillShip.Loading",
+		"Laster blandet materiale: {0}/{1}"
+	],
+	[
+		"LandfillShip.NeedDesignation",
+		"Opprett et egnet dumpingområde i havet."
+	],
+	[
+		"LandfillShip.WaitingRetry",
+		"Venter før et nytt navigasjonsforsøk."
+	],
+	[
+		"LandfillShip.Preparing",
+		"Forbereder en dumpingtur langs kysten."
+	],
+	[
+		"LandfillShip.SailingTo",
+		"Seiler til {0}"
+	],
+	[
+		"LandfillShip.Dumping",
+		"Dumper langs kysten med {0}/s; gjenværende last: {1}"
+	],
+	[
+		"LandfillShip.Stopped",
+		"Stoppet: kunne ikke nå en posisjon å dumpe fra (last inn lagringen på nytt for å prøve igjen)."
+	],
+	[
+		"LandfillShip.DieselEmpty",
+		"Dieselen er tom; returnerer til utfyllingsdepotet for å fylle drivstoff."
+	],
+	[
+		"LandfillShip.DieselLow",
+		"Lav dieselreserve ({0}/{1}); returnerer til utfyllingsdepotet for å fylle drivstoff."
+	],
+	[
+		"LandfillShip.ZoneReservedBy",
+		"Den valgte sonen er allerede reservert av utfyllingsskip nr. {0}; velger en annen sone."
+	],
+	[
+		"LandfillShip.NoFreeZone",
+		"Ingen egnet ledig dumpingsone i havet; venter før et nytt rutesøk."
+	],
+	[
+		"LandfillShip.RoutePassDone",
+		"Rutepassering fullført i sone ({0}, {1}); venter på neste egnede ledige sone langs kysten eller utover havet."
+	],
+	[
+		"LandfillShip.ZoneTaken",
+		"Et annet utfyllingsskip reserverte den valgte sonen; en annen rute velges snart."
+	],
+	[
+		"LandfillShip.NoWork",
+		"Ikke noe egnet dumpingarbeid; venter ved utfyllingsdepotet."
+	],
+	[
+		"LandfillShip.DumpingPaused",
+		"Dumping satt på pause i sone ({0}, {1}): {2}; prøver neste sone."
+	]
+]

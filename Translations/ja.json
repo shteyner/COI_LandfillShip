@@ -1,0 +1,114 @@
+[
+	[
+		"LandfillShip.Ship__name",
+		"埋立船 T4"
+	],
+	[
+		"LandfillShip.Ship__desc",
+		"埋立用貨物搬送施設で混合採掘素材を積み込み、海岸沿いの海上の投棄指定へ投棄して新しい陸地を造る浚渫船。"
+	],
+	[
+		"LandfillShip.Hold__name",
+		"埋立船倉"
+	],
+	[
+		"LandfillShip.Hold__desc",
+		"埋立船の単一の開放型船倉。"
+	],
+	[
+		"LandfillShip.Depot__name",
+		"埋立用貨物搬送施設 (8)"
+	],
+	[
+		"LandfillShip.Depot__desc",
+		"埋立船専用の貨物搬送施設。屋外の貯留場は採掘したあらゆるばら積み素材を混合採掘素材として受け入れ、桟橋の堆積塔がそれを船に積み込みます。"
+	],
+	[
+		"LandfillShip.Yard__name",
+		"埋立貯留場"
+	],
+	[
+		"LandfillShip.Yard__desc",
+		"埋立用貨物搬送施設の屋外貯留場。奥の端にある排出ブームから供給されます。"
+	],
+	[
+		"LandfillShip.RouteTitle",
+		"埋立ルート"
+	],
+	[
+		"LandfillShip.AllTowers",
+		"すべての塔"
+	],
+	[
+		"LandfillShip.ZoneNone",
+		"沿岸ルート：適切な海上エリアを待機中"
+	],
+	[
+		"LandfillShip.Zone",
+		"沿岸エリア：({0}, {1})"
+	],
+	[
+		"LandfillShip.DepartOnlyFull",
+		"埋立船は満載になってから出航します。"
+	],
+	[
+		"LandfillShip.Loading",
+		"混合素材を積み込み中：{0}/{1}"
+	],
+	[
+		"LandfillShip.NeedDesignation",
+		"適切な海上の投棄指定を作成してください。"
+	],
+	[
+		"LandfillShip.WaitingRetry",
+		"次の航行の試行まで待機中。"
+	],
+	[
+		"LandfillShip.Preparing",
+		"沿岸投棄の航海を準備中。"
+	],
+	[
+		"LandfillShip.SailingTo",
+		"航行中：{0}"
+	],
+	[
+		"LandfillShip.Dumping",
+		"沿岸で投棄中 {0}/秒、残りの積荷：{1}"
+	],
+	[
+		"LandfillShip.Stopped",
+		"停止：投棄できる位置に到達できませんでした（再試行するにはセーブをロードし直してください）。"
+	],
+	[
+		"LandfillShip.DieselEmpty",
+		"軽油燃料が尽きました。給油のため埋立用貨物搬送施設に戻ります。"
+	],
+	[
+		"LandfillShip.DieselLow",
+		"軽油燃料の残量が少なくなっています ({0}/{1})。給油のため埋立用貨物搬送施設に戻ります。"
+	],
+	[
+		"LandfillShip.ZoneReservedBy",
+		"選択したエリアは埋立船 #{0} がすでに予約しています。別のエリアを選びます。"
+	],
+	[
+		"LandfillShip.NoFreeZone",
+		"利用できる空いた海上投棄エリアがありません。ルートを再検索するまで待機します。"
+	],
+	[
+		"LandfillShip.RoutePassDone",
+		"エリア ({0}, {1}) のルート通過が完了しました。沿岸沿いまたは沖側の次の利用可能な空きエリアを待機中。"
+	],
+	[
+		"LandfillShip.ZoneTaken",
+		"別の埋立船が選択したエリアを予約しました。まもなく別のルートを選びます。"
+	],
+	[
+		"LandfillShip.NoWork",
+		"可能な投棄作業がありません。埋立用貨物搬送施設で待機中。"
+	],
+	[
+		"LandfillShip.DumpingPaused",
+		"エリア ({0}, {1}) での投棄を一時停止：{2}。次のエリアを試します。"
+	]
+]

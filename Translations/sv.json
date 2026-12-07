@@ -1,0 +1,114 @@
+[
+	[
+		"LandfillShip.Ship__name",
+		"Utfyllnadsfartyg T4"
+	],
+	[
+		"LandfillShip.Ship__desc",
+		"Mudderverk som lastar blandat brutet material vid sin utfyllnadsdepå och tippar det på tippanvisningar i havet längs kusten, så att nytt land skapas."
+	],
+	[
+		"LandfillShip.Hold__name",
+		"Utfyllnadslastrum"
+	],
+	[
+		"LandfillShip.Hold__desc",
+		"Utfyllnadsfartygets enda öppna lastrum."
+	],
+	[
+		"LandfillShip.Depot__name",
+		"Utfyllnadsdepå (8)"
+	],
+	[
+		"LandfillShip.Depot__desc",
+		"Utfyllnadsfartygets egen depå. Dess öppna upplag tar emot allt brutet bulkmaterial som blandat brutet material, och ett stapeltorn på piren lastar det i fartyget."
+	],
+	[
+		"LandfillShip.Yard__name",
+		"Utfyllnadsupplag"
+	],
+	[
+		"LandfillShip.Yard__desc",
+		"Utfyllnadsdepåns öppna upplag, som fylls av utmatningsbommen i dess bortre ände."
+	],
+	[
+		"LandfillShip.RouteTitle",
+		"Utfyllnadsrutt"
+	],
+	[
+		"LandfillShip.AllTowers",
+		"Alla torn"
+	],
+	[
+		"LandfillShip.ZoneNone",
+		"Kustrutt: väntar på en lämplig havszon"
+	],
+	[
+		"LandfillShip.Zone",
+		"Kustzon: ({0}, {1})"
+	],
+	[
+		"LandfillShip.DepartOnlyFull",
+		"Utfyllnadsfartyg avgår bara med full last."
+	],
+	[
+		"LandfillShip.Loading",
+		"Lastar blandat material: {0}/{1}"
+	],
+	[
+		"LandfillShip.NeedDesignation",
+		"Skapa en lämplig tippanvisning i havet."
+	],
+	[
+		"LandfillShip.WaitingRetry",
+		"Väntar före ett nytt navigeringsförsök."
+	],
+	[
+		"LandfillShip.Preparing",
+		"Förbereder en tippningsresa längs kusten."
+	],
+	[
+		"LandfillShip.SailingTo",
+		"Seglar till {0}"
+	],
+	[
+		"LandfillShip.Dumping",
+		"Tippar längs kusten med {0}/s; återstående last: {1}"
+	],
+	[
+		"LandfillShip.Stopped",
+		"Stoppad: kunde inte nå en position att tippa från (läs in sparningen igen för att försöka på nytt)."
+	],
+	[
+		"LandfillShip.DieselEmpty",
+		"Dieseln är slut; återvänder till utfyllnadsdepån för att tanka."
+	],
+	[
+		"LandfillShip.DieselLow",
+		"Låg dieselreserv ({0}/{1}); återvänder till utfyllnadsdepån för att tanka."
+	],
+	[
+		"LandfillShip.ZoneReservedBy",
+		"Den valda zonen är redan reserverad av utfyllnadsfartyg nr {0}; väljer en annan zon."
+	],
+	[
+		"LandfillShip.NoFreeZone",
+		"Ingen lämplig ledig tippzon i havet; väntar före en ny ruttsökning."
+	],
+	[
+		"LandfillShip.RoutePassDone",
+		"Ruttpassage klar i zon ({0}, {1}); väntar på nästa lämpliga lediga zon längs kusten eller utåt havet."
+	],
+	[
+		"LandfillShip.ZoneTaken",
+		"Ett annat utfyllnadsfartyg reserverade den valda zonen; en annan rutt väljs snart."
+	],
+	[
+		"LandfillShip.NoWork",
+		"Inget lämpligt tippningsarbete; väntar vid utfyllnadsdepån."
+	],
+	[
+		"LandfillShip.DumpingPaused",
+		"Tippning pausad i zon ({0}, {1}): {2}; försöker nästa zon."
+	]
+]

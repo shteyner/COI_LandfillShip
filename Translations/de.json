@@ -1,0 +1,114 @@
+[
+	[
+		"LandfillShip.Ship__name",
+		"Landgewinnungsschiff T4"
+	],
+	[
+		"LandfillShip.Ship__desc",
+		"Baggerschiff, das gemischtes Abbaumaterial aus seinem Landgewinnungsdepot holt und es in Verkippungsgebieten im Meer entlang der Küste verkippt, um neues Land zu schaffen."
+	],
+	[
+		"LandfillShip.Hold__name",
+		"Landgewinnungsladeraum"
+	],
+	[
+		"LandfillShip.Hold__desc",
+		"Einziger offener Laderaum des Landgewinnungsschiffs."
+	],
+	[
+		"LandfillShip.Depot__name",
+		"Landgewinnungsdepot (8)"
+	],
+	[
+		"LandfillShip.Depot__desc",
+		"Eigenes Depot des Landgewinnungsschiffs. Sein offener Lagerplatz nimmt jedes abgebaute Schüttgut als gemischtes Abbaumaterial an, und ein Absetzerturm auf dem Pier lädt es in das Schiff."
+	],
+	[
+		"LandfillShip.Yard__name",
+		"Landgewinnungslager"
+	],
+	[
+		"LandfillShip.Yard__desc",
+		"Offener Lagerplatz des Landgewinnungsdepots, befüllt durch den Abwurfausleger an seinem hinteren Ende."
+	],
+	[
+		"LandfillShip.RouteTitle",
+		"Verkippungsroute"
+	],
+	[
+		"LandfillShip.AllTowers",
+		"Alle Türme"
+	],
+	[
+		"LandfillShip.ZoneNone",
+		"Küstenroute: Warte auf ein geeignetes Meeresgebiet"
+	],
+	[
+		"LandfillShip.Zone",
+		"Küstenabschnitt: ({0}, {1})"
+	],
+	[
+		"LandfillShip.DepartOnlyFull",
+		"Landgewinnungsschiffe legen nur mit voller Ladung ab."
+	],
+	[
+		"LandfillShip.Loading",
+		"Lade gemischtes Material: {0}/{1}"
+	],
+	[
+		"LandfillShip.NeedDesignation",
+		"Lege ein geeignetes Verkippungsgebiet im Meer fest."
+	],
+	[
+		"LandfillShip.WaitingRetry",
+		"Warte vor einem weiteren Navigationsversuch."
+	],
+	[
+		"LandfillShip.Preparing",
+		"Bereite eine Verkippungsfahrt entlang der Küste vor."
+	],
+	[
+		"LandfillShip.SailingTo",
+		"Unterwegs zu {0}"
+	],
+	[
+		"LandfillShip.Dumping",
+		"Verkippe entlang der Küste mit {0}/s; verbleibende Ladung: {1}"
+	],
+	[
+		"LandfillShip.Stopped",
+		"Angehalten: Keine Position zum Verkippen erreichbar (Spielstand neu laden, um es erneut zu versuchen)."
+	],
+	[
+		"LandfillShip.DieselEmpty",
+		"Diesel aufgebraucht; kehre zum Betanken zum Landgewinnungsdepot zurück."
+	],
+	[
+		"LandfillShip.DieselLow",
+		"Geringer Dieselvorrat ({0}/{1}); kehre zum Betanken zum Landgewinnungsdepot zurück."
+	],
+	[
+		"LandfillShip.ZoneReservedBy",
+		"Das gewählte Gebiet ist bereits von Landgewinnungsschiff #{0} reserviert; wähle ein anderes Gebiet."
+	],
+	[
+		"LandfillShip.NoFreeZone",
+		"Kein geeignetes freies Verkippungsgebiet im Meer; warte vor einer neuen Routensuche."
+	],
+	[
+		"LandfillShip.RoutePassDone",
+		"Routendurchgang im Gebiet ({0}, {1}) abgeschlossen; warte auf das nächste geeignete freie Gebiet entlang der Küste oder seewärts."
+	],
+	[
+		"LandfillShip.ZoneTaken",
+		"Ein anderes Landgewinnungsschiff hat das gewählte Gebiet reserviert; wähle in Kürze eine andere Route."
+	],
+	[
+		"LandfillShip.NoWork",
+		"Keine geeignete Verkippungsarbeit; warte am Landgewinnungsdepot."
+	],
+	[
+		"LandfillShip.DumpingPaused",
+		"Verkippung im Gebiet ({0}, {1}) pausiert: {2}; versuche das nächste Gebiet."
+	]
+]

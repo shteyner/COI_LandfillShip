@@ -1,0 +1,114 @@
+[
+	[
+		"LandfillShip.Ship__name",
+		"Täitelaev T4"
+	],
+	[
+		"LandfillShip.Ship__desc",
+		"Süvenduslaev, mis laadib oma täitelaos kaevandatud segamaterjali ja ladestab selle ookeanis ranniku lähedal mahaladustuse tähistustele, luues uut maad."
+	],
+	[
+		"LandfillShip.Hold__name",
+		"Täitelaeva trümm"
+	],
+	[
+		"LandfillShip.Hold__desc",
+		"Täitelaeva ainus avatud trümm."
+	],
+	[
+		"LandfillShip.Depot__name",
+		"Täiteladu (8)"
+	],
+	[
+		"LandfillShip.Depot__desc",
+		"Täitelaeva oma ladu. Selle avatud hoov võtab vastu igasugust kaevandatud puistematerjali kaevandatud segamaterjalina ning kail asuv ladustamistorn laadib selle laevale."
+	],
+	[
+		"LandfillShip.Yard__name",
+		"Täitelao hoov"
+	],
+	[
+		"LandfillShip.Yard__desc",
+		"Täitelao avatud laohoov, mida täidab selle kaugemas otsas olev mahalaadimisnool."
+	],
+	[
+		"LandfillShip.RouteTitle",
+		"Täitmise marsruut"
+	],
+	[
+		"LandfillShip.AllTowers",
+		"Kõik tornid"
+	],
+	[
+		"LandfillShip.ZoneNone",
+		"Rannikumarsruut: ootab sobivat ookeanitsooni"
+	],
+	[
+		"LandfillShip.Zone",
+		"Rannikutsoon: ({0}, {1})"
+	],
+	[
+		"LandfillShip.DepartOnlyFull",
+		"Täitelaevad lahkuvad ainult täie lastiga."
+	],
+	[
+		"LandfillShip.Loading",
+		"Segamaterjali laadimine: {0}/{1}"
+	],
+	[
+		"LandfillShip.NeedDesignation",
+		"Loo sobiv mahaladustuse tähistus ookeanis."
+	],
+	[
+		"LandfillShip.WaitingRetry",
+		"Ootab enne uut navigeerimiskatset."
+	],
+	[
+		"LandfillShip.Preparing",
+		"Valmistub ranniku-äärseks ladestusreisiks."
+	],
+	[
+		"LandfillShip.SailingTo",
+		"Sõidab sihtkohta {0}"
+	],
+	[
+		"LandfillShip.Dumping",
+		"Ladestab ranniku ääres kiirusega {0}/s; lasti jäänud: {1}"
+	],
+	[
+		"LandfillShip.Stopped",
+		"Peatatud: ladestuskohta ei õnnestunud jõuda (uuesti proovimiseks laadi salvestus uuesti)."
+	],
+	[
+		"LandfillShip.DieselEmpty",
+		"Diisel otsas; naaseb tankimiseks täitelattu."
+	],
+	[
+		"LandfillShip.DieselLow",
+		"Diislivaru on väike ({0}/{1}); naaseb tankimiseks täitelattu."
+	],
+	[
+		"LandfillShip.ZoneReservedBy",
+		"Valitud tsooni on juba broneerinud täitelaev nr {0}; valitakse teine tsoon."
+	],
+	[
+		"LandfillShip.NoFreeZone",
+		"Sobivat vaba ladestustsooni ookeanis pole; ootab enne uut marsruudi otsingut."
+	],
+	[
+		"LandfillShip.RoutePassDone",
+		"Marsruudi läbimine tsoonis ({0}, {1}) lõpetatud; ootab järgmist sobivat vaba tsooni ranniku ääres või mere poole."
+	],
+	[
+		"LandfillShip.ZoneTaken",
+		"Teine täitelaev broneeris valitud tsooni; varsti valitakse teine marsruut."
+	],
+	[
+		"LandfillShip.NoWork",
+		"Sobivat ladestustööd pole; ootab täitelaos."
+	],
+	[
+		"LandfillShip.DumpingPaused",
+		"Ladestus tsoonis ({0}, {1}) peatatud: {2}; proovitakse järgmist tsooni."
+	]
+]

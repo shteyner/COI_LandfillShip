@@ -1,0 +1,114 @@
+[
+	[
+		"LandfillShip.Ship__name",
+		"填海船 T4"
+	],
+	[
+		"LandfillShip.Ship__desc",
+		"挖泥船，在其填海港裝載開採混合物，並沿海岸傾倒至海洋中的傾倒規劃區，造出新的陸地。"
+	],
+	[
+		"LandfillShip.Hold__name",
+		"填海貨艙"
+	],
+	[
+		"LandfillShip.Hold__desc",
+		"填海船唯一的開放式貨艙。"
+	],
+	[
+		"LandfillShip.Depot__name",
+		"填海港 (8)"
+	],
+	[
+		"LandfillShip.Depot__desc",
+		"填海船專用港口。其露天堆場接受任何開採的散裝材料作為開採混合物，碼頭上的堆料塔會將其裝入船中。"
+	],
+	[
+		"LandfillShip.Yard__name",
+		"填海堆場"
+	],
+	[
+		"LandfillShip.Yard__desc",
+		"填海港的露天堆場，由其遠端的卸料臂供料。"
+	],
+	[
+		"LandfillShip.RouteTitle",
+		"填海路線"
+	],
+	[
+		"LandfillShip.AllTowers",
+		"所有塔"
+	],
+	[
+		"LandfillShip.ZoneNone",
+		"沿岸路線：正在等待合適的海洋區域"
+	],
+	[
+		"LandfillShip.Zone",
+		"沿岸區域：({0}, {1})"
+	],
+	[
+		"LandfillShip.DepartOnlyFull",
+		"填海船只在滿載時出發。"
+	],
+	[
+		"LandfillShip.Loading",
+		"正在裝載混合物：{0}/{1}"
+	],
+	[
+		"LandfillShip.NeedDesignation",
+		"請在海洋中建立合適的傾倒規劃區。"
+	],
+	[
+		"LandfillShip.WaitingRetry",
+		"等待下一次航行嘗試。"
+	],
+	[
+		"LandfillShip.Preparing",
+		"正在準備沿岸傾倒航程。"
+	],
+	[
+		"LandfillShip.SailingTo",
+		"正在駛往 {0}"
+	],
+	[
+		"LandfillShip.Dumping",
+		"正在沿岸傾倒，{0}/秒；剩餘貨物：{1}"
+	],
+	[
+		"LandfillShip.Stopped",
+		"已停止：無法抵達可傾倒的位置（重新載入存檔以重試）。"
+	],
+	[
+		"LandfillShip.DieselEmpty",
+		"柴油耗盡；返回填海港加油。"
+	],
+	[
+		"LandfillShip.DieselLow",
+		"柴油儲備不足 ({0}/{1})；返回填海港加油。"
+	],
+	[
+		"LandfillShip.ZoneReservedBy",
+		"所選區域已被 #{0} 號填海船預留；正在選擇其他區域。"
+	],
+	[
+		"LandfillShip.NoFreeZone",
+		"沒有合適的空閒海洋傾倒區域；等待後重新搜尋路線。"
+	],
+	[
+		"LandfillShip.RoutePassDone",
+		"已完成區域 ({0}, {1}) 的路線行程；正在等待沿岸或向海方向的下一個合適空閒區域。"
+	],
+	[
+		"LandfillShip.ZoneTaken",
+		"另一艘填海船預留了所選區域；很快將選擇其他路線。"
+	],
+	[
+		"LandfillShip.NoWork",
+		"沒有合適的傾倒工作；正在填海港等待。"
+	],
+	[
+		"LandfillShip.DumpingPaused",
+		"區域 ({0}, {1}) 的傾倒已暫停：{2}；正在嘗試下一個區域。"
+	]
+]
