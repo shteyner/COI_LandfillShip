@@ -1,6 +1,6 @@
 {
   "id": "LandfillShip",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "display_name": "Landfill Ship",
   "authors": [ "shteyner" ],
   "description_short": "Dedicated landfill ship with a custom dredger model with a bow rainbow nozzle, coastline routing",
