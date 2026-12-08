@@ -80,12 +80,12 @@
 		"Stoppet: kunne ikke nå en posisjon å dumpe fra (last inn lagringen på nytt for å prøve igjen)."
 	],
 	[
-		"LandfillShip.DieselEmpty",
-		"Dieselen er tom; returnerer til utfyllingsdepotet for å fylle drivstoff."
+		"LandfillShip.FuelEmpty",
+		"Drivstoffet er tomt; returnerer til utfyllingsdepotet for å fylle drivstoff."
 	],
 	[
-		"LandfillShip.DieselLow",
-		"Lav dieselreserve ({0}/{1}); returnerer til utfyllingsdepotet for å fylle drivstoff."
+		"LandfillShip.FuelLow",
+		"Lav drivstoffreserve ({0}/{1}); returnerer til utfyllingsdepotet for å fylle drivstoff."
 	],
 	[
 		"LandfillShip.ZoneReservedBy",

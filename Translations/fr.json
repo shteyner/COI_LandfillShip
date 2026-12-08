@@ -80,12 +80,12 @@
 		"Arrêté : impossible d'atteindre une position de déversement (rechargez la sauvegarde pour réessayer)."
 	],
 	[
-		"LandfillShip.DieselEmpty",
-		"Diesel épuisé ; retour au dépôt de remblai pour faire le plein."
+		"LandfillShip.FuelEmpty",
+		"Carburant épuisé ; retour au dépôt de remblai pour faire le plein."
 	],
 	[
-		"LandfillShip.DieselLow",
-		"Réserve de diesel faible ({0}/{1}) ; retour au dépôt de remblai pour faire le plein."
+		"LandfillShip.FuelLow",
+		"Réserve de carburant faible ({0}/{1}) ; retour au dépôt de remblai pour faire le plein."
 	],
 	[
 		"LandfillShip.ZoneReservedBy",

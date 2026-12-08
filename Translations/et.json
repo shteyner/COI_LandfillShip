@@ -80,12 +80,12 @@
 		"Peatatud: ladestuskohta ei õnnestunud jõuda (uuesti proovimiseks laadi salvestus uuesti)."
 	],
 	[
-		"LandfillShip.DieselEmpty",
-		"Diisel otsas; naaseb tankimiseks täitelattu."
+		"LandfillShip.FuelEmpty",
+		"Kütus otsas; naaseb tankimiseks täitelattu."
 	],
 	[
-		"LandfillShip.DieselLow",
-		"Diislivaru on väike ({0}/{1}); naaseb tankimiseks täitelattu."
+		"LandfillShip.FuelLow",
+		"Kütusevaru on väike ({0}/{1}); naaseb tankimiseks täitelattu."
 	],
 	[
 		"LandfillShip.ZoneReservedBy",

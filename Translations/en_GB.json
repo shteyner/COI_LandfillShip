@@ -80,12 +80,12 @@
 		"Stopped: could not reach a position to dump from (reload the save to retry)."
 	],
 	[
-		"LandfillShip.DieselEmpty",
-		"Diesel exhausted; returning to the landfill depot for refuelling."
+		"LandfillShip.FuelEmpty",
+		"Fuel exhausted; returning to the landfill depot for refuelling."
 	],
 	[
-		"LandfillShip.DieselLow",
-		"Low diesel reserve ({0}/{1}); returning to the landfill depot for refuelling."
+		"LandfillShip.FuelLow",
+		"Low fuel reserve ({0}/{1}); returning to the landfill depot for refuelling."
 	],
 	[
 		"LandfillShip.ZoneReservedBy",

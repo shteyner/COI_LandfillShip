@@ -15,7 +15,7 @@ namespace LandfillShip;
 
 /// <summary>
 /// Uses the single dredger prefab (v2: vanilla T4 hull, open hopper hold, bow rainbow nozzle)
-/// instead of the vanilla front/rear/module visuals.
+/// instead of the vanilla front/rear/module visuals; on hydrogen, the cut dredger plus the vanilla hydrogen ends.
 /// </summary>
 internal static class LandfillShipVisualPatches {
     internal static readonly string[] CargoStageNames = {
@@ -98,6 +98,7 @@ internal static class LandfillShipVisualPatches {
         model.localPosition = Vector3.zero;
         model.localRotation = Quaternion.identity;
         AssetsDb assetsDb = s_assetsDbField?.GetValue(__instance) as AssetsDb;
+        AttachHydrogenEnds(cargoShip, shipRoot, model, assetsDb);
         PrepareStackerParts(assetsDb);
         ApplyModelMaterials(model, assetsDb);
         LandfillShipStackerParts.Attach(model, yaw);
@@ -110,6 +111,50 @@ internal static class LandfillShipVisualPatches {
         HideVanillaModules(__instance);
         visuals.EnsureOceanMask();
         Log.Info($"LandfillShip: dredger v2 visuals attached to ship #{cargoShip.Id.Value}; materials: {s_materialState}");
+    }
+
+    /// <summary>Half the hull length between the vanilla bow and stern joints (eight 10 m module slots).</summary>
+    private const float HalfHullLength = 40f;
+
+    /// <summary>Hydrogen model's bow: the vanilla hydrogen bow mesh without its forecastle mast, at the bow joint.</summary>
+    private const string HydrogenFrontRendererName = "H2_Front";
+    private static Material s_vanillaHydrogenMaterial;
+
+    /// <summary>
+    /// Hydrogen fuel: the model is the dredger with its ends cut off plus the mast-less hydrogen bow (H2_Front).
+    /// CargoShipMb placed the vanilla hydrogen stern (BackPrefabPath, which also drives the engine particles) for a
+    /// one-slot ship; move it to the stern joint. The bow gets the vanilla hydrogen ship material.
+    /// </summary>
+    private static void AttachHydrogenEnds(CargoShipV2 ship, Transform shipRoot, Transform model, AssetsDb assetsDb) {
+        if (ship.Prototype.GetGraphicsFor(ship.FuelProto).FrontPrefabPath != LandfillShipData.HydrogenPrefabPath) return;
+        Transform rear = shipRoot.Cast<Transform>().FirstOrDefault(t => t != model
+            && t.GetComponentsInChildren<Transform>(true).Any(c => c.name == "RearEngineParticles"));
+        if (rear != null) rear.localPosition = new Vector3(-HalfHullLength, 0f, 0f);
+        else Log.Warning("LandfillShip: hydrogen stern not found under the ship");
+        if (assetsDb == null) return;
+
+        Renderer bow = model.GetComponentsInChildren<Renderer>(true).FirstOrDefault(r => r.name == HydrogenFrontRendererName);
+        if (s_vanillaHydrogenMaterial == null
+            && assetsDb.TryGetSharedPrefab(LandfillShipData.VanillaHydrogenFrontPrefabPath, out GameObject vanillaFront)) {
+            s_vanillaHydrogenMaterial = vanillaFront.GetComponentsInChildren<Renderer>(true)
+                .SelectMany(r => r.sharedMaterials).FirstOrDefault(m => m != null);
+        }
+        if (bow != null && s_vanillaHydrogenMaterial != null) {
+            Material[] slots = bow.sharedMaterials;
+            for (int i = 0; i < slots.Length; i++) slots[i] = s_vanillaHydrogenMaterial;
+            bow.sharedMaterials = slots;
+        } else if (bow == null) {
+            // Older bundle without the mast-less bow: fall back to the vanilla hydrogen bow.
+            GameObject front = assetsDb.GetClonedPrefabOrEmptyGo(LandfillShipData.VanillaHydrogenFrontPrefabPath);
+            front.transform.SetParent(shipRoot, false);
+            // Keep the prefab's own root rotation, as CargoShipMb does for the vanilla ends.
+            front.transform.localPosition = new Vector3(HalfHullLength, 0f, 0f);
+            Log.Warning("LandfillShip: H2_Front missing from the hydrogen model; using the vanilla hydrogen bow");
+        } else {
+            Log.Warning("LandfillShip: vanilla hydrogen ship material not found; the hydrogen bow keeps its bundle material");
+        }
+        Log.Info($"LandfillShip: hydrogen bow and stern attached to ship #{ship.Id.Value} (stern found: {rear != null}, " +
+            $"bow material: {s_vanillaHydrogenMaterial?.name ?? "none"})");
     }
 
     /// <summary>
@@ -141,6 +186,7 @@ internal static class LandfillShipVisualPatches {
         }
         int hull = 0, cargo = 0, stacker = 0, sorter = 0;
         foreach (Renderer renderer in model.GetComponentsInChildren<Renderer>(true)) {
+            if (renderer.name == HydrogenFrontRendererName) continue;  // set by AttachHydrogenEnds
             bool isCargo = renderer.name.StartsWith("CargoPile_", StringComparison.Ordinal);
             Material replacement;
             if (renderer.name == HopperRendererName) {
@@ -268,14 +314,14 @@ internal static class LandfillShipVisualPatches {
         private Transform m_model;
         private GameObject m_oceanMask;
 
-        /// <summary>One water-cut quad over the whole hold opening (x -39.75..39.75, beam 18.9 m), below the coaming top.</summary>
+        /// <summary>One water-cut quad over the whole hold opening (x -39.75..39.75, beam 18.9 m), just under the coaming top (5.05, deck level).</summary>
         internal void EnsureOceanMask() {
             if (m_oceanMask != null || m_model == null || s_oceanMaskMaterial == null) return;
             m_oceanMask = new GameObject("LandfillShip_OceanMask");
             m_oceanMask.layer = m_model.gameObject.layer;
             Transform t = m_oceanMask.transform;
             t.SetParent(m_model, false);
-            t.localPosition = new Vector3(0f, 6.3f, 0f);
+            t.localPosition = new Vector3(0f, 4.95f, 0f);
             t.localRotation = Quaternion.Euler(90f, 0f, 0f);
             Vector3 meshSize = s_oceanMaskMesh.bounds.size;
             float sx = meshSize.x > 0.001f ? meshSize.x : 1f;

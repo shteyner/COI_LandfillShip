@@ -80,12 +80,12 @@
 		"Leállt: nem sikerült lerakási pozícióba jutni (töltsd be újra a mentést az újrapróbáláshoz)."
 	],
 	[
-		"LandfillShip.DieselEmpty",
-		"Elfogyott a dízel; visszatérés a feltöltő depóba tankolni."
+		"LandfillShip.FuelEmpty",
+		"Elfogyott az üzemanyag; visszatérés a feltöltő depóba tankolni."
 	],
 	[
-		"LandfillShip.DieselLow",
-		"Alacsony dízeltartalék ({0}/{1}); visszatérés a feltöltő depóba tankolni."
+		"LandfillShip.FuelLow",
+		"Alacsony üzemanyag-tartalék ({0}/{1}); visszatérés a feltöltő depóba tankolni."
 	],
 	[
 		"LandfillShip.ZoneReservedBy",

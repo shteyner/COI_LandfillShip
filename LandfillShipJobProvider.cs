@@ -112,7 +112,8 @@ public sealed class LandfillShipJobProvider : ICargoShipJobProvider, ICargoShipJ
     private int m_fuelConsumptionDisplayTicks;
 
     internal LandfillShipMaintenanceAdapter MaintenanceAdapter => m_maintenanceAdapter;
-    internal int CurrentFuelConsumptionPerMinute => m_displayedFuelConsumptionPerMinute;
+    /// <summary>In units of the current fuel (hydrogen burns more units for the same work).</summary>
+    internal int CurrentFuelConsumptionPerMinute => LandfillShipFuelPatches.ScaleForFuel(m_ship, m_displayedFuelConsumptionPerMinute);
 
     public bool IsDumpingVisualActive =>
         m_state == State.Dumping && m_visualMaterial != null && m_designation.HasValue && m_nozzleAligned;
@@ -195,6 +196,8 @@ public sealed class LandfillShipJobProvider : ICargoShipJobProvider, ICargoShipJ
     private State m_state;
     private int m_ticks;
     private int m_retryTicks;
+    // Not saved: only throttles retries after a failed attempt to sail off the map for a fuel switch.
+    private int m_fuelSwitchRetryTicks;
     // Continuous discharge after a "full" zone settled again (deep water: material slides off the edges).
     private int m_topUpTicks;
     private const int SettleTopUpTicks = 240;
@@ -349,6 +352,9 @@ public sealed class LandfillShipJobProvider : ICargoShipJobProvider, ICargoShipJ
         if (m_state == State.Done || m_ship.HasJobs) {
             return;
         }
+        if (m_ship.PendingFuelToChangeTo.HasValue && !m_ship.IsAtWorld && leaveToSwitchFuel()) {
+            return;
+        }
         if (m_ship.IsAtWorld) {
             m_ship.SetAtHomeAtMapEdge(m_ship.AssignedDockEntity);
             return;
@@ -368,6 +374,38 @@ public sealed class LandfillShipJobProvider : ICargoShipJobProvider, ICargoShipJ
                 updateDumping();
                 break;
         }
+    }
+
+    /// <summary>
+    /// A fuel switch ordered in the ship's menu is applied by vanilla once the ship is off the map with no jobs, as
+    /// for a cargo ship. Sail off now; the ship is then brought back to the map edge (see SimUpdate) and returns to
+    /// the depot, keeping its saved dumping route. Returns false if the ship cannot leave right now.
+    /// </summary>
+    private bool leaveToSwitchFuel() {
+        if (m_fuelSwitchRetryTicks > 0) {
+            m_fuelSwitchRetryTicks--;
+            return false;
+        }
+        if (m_ship.LeaveToWorld().HasValue) {
+            m_fuelConsumptionAccumulator = 0;
+            returnToPort(null);
+            Log.Info(
+                $"LandfillShip SHIP #{m_ship.Id.Value}: sailing off the map to switch fuel from {m_ship.FuelProto.Id} " +
+                $"to {m_ship.PendingFuelToChangeTo.Value.Id}");
+            return true;
+        }
+        // No way off the map (e.g. a closed lake): switch at the depot instead so the paid switch is not stuck.
+        m_fuelSwitchRetryTicks = 600;
+        CargoDepot depot = m_ship.AssignedDepot.ValueOrNull;
+        if (depot != null && m_ship.IsDocked && m_ship.DockedAt.ValueOrNull == depot) {
+            ProductProto oldFuel = m_ship.FuelProto;
+            LandfillShipFuelPatches.ApplyPendingFuelChange(m_ship);
+            m_fuelConsumptionAccumulator = 0;
+            Log.Warning(
+                $"LandfillShip SHIP #{m_ship.Id.Value}: cannot sail off the map; fuel switched from {oldFuel.Id} " +
+                $"to {m_ship.FuelProto.Id} at the depot");
+        }
+        return false;
     }
 
     private void updateFuelConsumptionDisplay() {
@@ -400,21 +438,23 @@ public sealed class LandfillShipJobProvider : ICargoShipJobProvider, ICargoShipJ
         } else if (consumptionPerMinute == DumpingFuelPerMinute) {
             m_dumpingFuelTicks++;
         }
-        while (m_fuelConsumptionAccumulator >= FuelAccumulatorPerUnit) {
+        // Rates are in diesel units; one unit of a less energy-dense fuel lasts proportionally shorter.
+        int accumulatorPerUnit = LandfillShipFuelPatches.AccumulatorPerUnit(m_ship, FuelAccumulatorPerUnit);
+        while (m_fuelConsumptionAccumulator >= accumulatorPerUnit) {
             if (m_ship.FuelBuffer.Quantity.IsPositive) {
                 m_ship.ConsumeFuel(1.Quantity());
             }
-            m_fuelConsumptionAccumulator -= FuelAccumulatorPerUnit;
+            m_fuelConsumptionAccumulator -= accumulatorPerUnit;
         }
 
         Quantity fuel = m_ship.FuelBuffer.Quantity;
-        if (m_state != State.Loading && m_state != State.Done && fuel <= LowFuelReturnThreshold.Quantity()) {
+        if (m_state != State.Loading && m_state != State.Done && fuel <= LandfillShipFuelPatches.ScaleForFuel(m_ship, LowFuelReturnThreshold).Quantity()) {
             string reason = fuel.IsNotPositive
-                ? LandfillStrings.DieselEmpty.TranslatedString
-                : LandfillStrings.DieselLow.Format(fuel.ToString(), m_ship.FuelBuffer.Capacity.ToString()).Value;
+                ? LandfillStrings.FuelEmpty.TranslatedString
+                : LandfillStrings.FuelLow.Format(fuel.ToString(), m_ship.FuelBuffer.Capacity.ToString()).Value;
             returnToPort(reason);
             Log.Info(
-                $"LandfillShip SHIP #{m_ship.Id.Value}: low Diesel reserve {fuel}/{m_ship.FuelBuffer.Capacity}; " +
+                $"LandfillShip SHIP #{m_ship.Id.Value}: low {m_ship.FuelProto.Id} reserve {fuel}/{m_ship.FuelBuffer.Capacity}; " +
                 "returning to depot before continuing the saved dumping route");
         }
     }
@@ -464,7 +504,7 @@ public sealed class LandfillShipJobProvider : ICargoShipJobProvider, ICargoShipJ
             if (m_retryTicks++ >= 600) {
                 m_retryTicks = 0;
                 Log.Info(
-                    $"LandfillShip SHIP #{m_ship.Id.Value}: waiting for the landfill depot to refill Diesel " +
+                    $"LandfillShip SHIP #{m_ship.Id.Value}: waiting for the landfill depot to refill {m_ship.FuelProto.Id} " +
                     $"{fuel}/{fuelCapacity} above {DepartureFuelPercent}% before resuming the saved dumping route.");
             }
             return;
@@ -474,7 +514,7 @@ public sealed class LandfillShipJobProvider : ICargoShipJobProvider, ICargoShipJ
         m_dumpingWarning = null;
         Log.Info(
             $"LandfillShip SHIP #{m_ship.Id.Value}: mixed material {quantity}/{capacity}, " +
-            $"Diesel {fuel}/{fuelCapacity}; resuming the saved dumping route");
+            $"{m_ship.FuelProto.Id} {fuel}/{fuelCapacity}; resuming the saved dumping route");
         m_state = State.WaitingForDesignation;
     }
 

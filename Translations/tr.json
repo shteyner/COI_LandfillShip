@@ -80,12 +80,12 @@
 		"Durduruldu: döküm yapılacak bir konuma ulaşılamadı (yeniden denemek için kaydı tekrar yükleyin)."
 	],
 	[
-		"LandfillShip.DieselEmpty",
-		"Dizel bitti; yakıt ikmali için dolgu deposuna dönülüyor."
+		"LandfillShip.FuelEmpty",
+		"Yakıt bitti; yakıt ikmali için dolgu deposuna dönülüyor."
 	],
 	[
-		"LandfillShip.DieselLow",
-		"Dizel rezervi düşük ({0}/{1}); yakıt ikmali için dolgu deposuna dönülüyor."
+		"LandfillShip.FuelLow",
+		"Yakıt rezervi düşük ({0}/{1}); yakıt ikmali için dolgu deposuna dönülüyor."
 	],
 	[
 		"LandfillShip.ZoneReservedBy",

@@ -45,6 +45,10 @@ internal sealed class LandfillShipData : IModData {
     private const double ResearchCostFactor = 1.2;
     /// <summary>Vanilla T4 bow prefab; its "CargoShip" material (Mafi/Standard) is reused by the dredger model.</summary>
     internal static string VanillaFrontPrefabPath = "Assets/Base/Ships/CargoShip/CargoShip_Front.prefab";
+    /// <summary>The dredger with its diesel bow and stern cut off (|x| &gt; 40), for the hydrogen fuel.</summary>
+    internal const string HydrogenPrefabPath = "Assets/LandfillShip/Dredger_T4_H2_Game.prefab";
+    /// <summary>Vanilla T4 hydrogen bow, added under the ship by the visual patches.</summary>
+    internal static string VanillaHydrogenFrontPrefabPath = "Assets/Base/Ships/CargoShip/HydrogenFront.prefab";
 
     public void RegisterData(ProtoRegistrator registrator) {
         LooseProductProto mixedMaterial = registrator.PrototypesDb.GetOrThrow<LooseProductProto>(
@@ -61,12 +65,12 @@ internal sealed class LandfillShipData : IModData {
         if (!string.IsNullOrEmpty(source.Graphics.FrontPrefabPath)) VanillaFrontPrefabPath = source.Graphics.FrontPrefabPath;
         var shipStrings = new Proto.Str(LandfillStrings.ShipName, LandfillStrings.ShipDesc);
 
-        CargoShipProto.FuelData dieselFuel = null;
+        // Diesel, and hydrogen like the vanilla T4 (same research lock, switch cost and fuel ratio). Hydrogen swaps
+        // the model: the dredger with its ends cut off plus the vanilla hydrogen bow and stern (visual patches).
+        CargoShipProto.FuelData dieselFuel = null, vanillaHydrogen = null;
         foreach (CargoShipProto.FuelData fuel in source.AvailableFuels) {
-            if (fuel.FuelProto.Id == Ids.Products.Diesel) {
-                dieselFuel = fuel;
-                break;
-            }
+            if (fuel.FuelProto.Id == Ids.Products.Diesel) dieselFuel = fuel;
+            else if (fuel.FuelProto.Id == Ids.Products.Hydrogen) vanillaHydrogen = fuel;
         }
         if (dieselFuel == null) {
             throw new System.InvalidOperationException("Cargo Ship T4 has no Diesel fuel data.");
@@ -95,6 +99,33 @@ internal sealed class LandfillShipData : IModData {
             source.Graphics.BasicBoxColliderSize,
             source.Graphics.IconPath);
 
+        var fuels = new System.Collections.Generic.List<CargoShipProto.FuelData> { dieselFuel };
+        if (vanillaHydrogen != null && vanillaHydrogen.CustomGraphics.HasValue) {
+            CargoShipProto.Gfx vanillaH2 = vanillaHydrogen.CustomGraphics.Value;
+            VanillaHydrogenFrontPrefabPath = vanillaH2.FrontPrefabPath;
+            var hydrogenGraphics = new CargoShipProto.Gfx(
+                HydrogenPrefabPath,
+                vanillaH2.BackPrefabPath,   // placed by CargoShipMb (engine particles), moved to the stern by the visual patches
+                "EMPTY",
+                null,
+                null,
+                null,
+                source.Graphics.ModuleSlotLength,
+                source.Graphics.BasicBoxColliderSize,
+                source.Graphics.IconPath);
+            fuels.Add(new CargoShipProto.FuelData(
+                vanillaHydrogen.FuelProto,
+                vanillaHydrogen.FuelPerJourneyBase,
+                vanillaHydrogen.FuelPerJourneyPerModule,
+                vanillaHydrogen.LockingProto,
+                vanillaHydrogen.CompatibleFuels,
+                vanillaHydrogen.Cost,
+                vanillaHydrogen.PollutionPercent,
+                hydrogenGraphics));
+        } else {
+            Mafi.Log.Warning("LandfillShip: Cargo Ship T4 has no hydrogen fuel with its own graphics; hydrogen is not offered.");
+        }
+
         registrator.PrototypesDb.Add(new CargoShipProto(
             LandfillShipIds.Ship,
             shipStrings,
@@ -106,7 +137,7 @@ internal sealed class LandfillShipData : IModData {
             80.Seconds(),
             1,
             ImmutableArray.Create<CargoShipModuleProto>(hold),
-            Mafi.Collections.ImmutableCollections.ImmutableArray.Create(dieselFuel),
+            fuels.ToImmutableArray(),
             shipGraphics,
             source.CapacityMultiplier));
 

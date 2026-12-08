@@ -42,8 +42,8 @@ internal static class LandfillStrings {
     public static readonly LocStr Stopped = Loc.Str(P + "Stopped", "Stopped: could not reach a position to dump from (reload the save to retry).", "ship status");
 
     // ---- ship warnings ---------------------------------------------------------------------------------------
-    public static readonly LocStr DieselEmpty = Loc.Str(P + "DieselEmpty", "Diesel exhausted; returning to the landfill depot for refuelling.", "ship warning");
-    public static readonly LocStr2 DieselLow = Loc.Str2(P + "DieselLow", "Low Diesel reserve ({0}/{1}); returning to the landfill depot for refuelling.", "ship warning, {0} is the fuel quantity, {1} the tank capacity");
+    public static readonly LocStr FuelEmpty = Loc.Str(P + "FuelEmpty", "Fuel exhausted; returning to the landfill depot for refuelling.", "ship warning");
+    public static readonly LocStr2 FuelLow = Loc.Str2(P + "FuelLow", "Low fuel reserve ({0}/{1}); returning to the landfill depot for refuelling.", "ship warning, {0} is the fuel quantity, {1} the tank capacity");
     public static readonly LocStr1 ZoneReservedBy = Loc.Str1(P + "ZoneReservedBy", "Selected zone is already reserved by landfill ship #{0}; choosing another zone.", "ship warning, {0} is the number of the other ship");
     public static readonly LocStr NoFreeZone = Loc.Str(P + "NoFreeZone", "No eligible unreserved ocean dumping zone; waiting before another route search.", "ship warning");
     public static readonly LocStr2 RoutePassDone = Loc.Str2(P + "RoutePassDone", "Route pass complete at zone ({0}, {1}); waiting for the next eligible unreserved alongshore or seaward zone.", "ship warning, {0} and {1} are map coordinates");

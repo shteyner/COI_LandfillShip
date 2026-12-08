@@ -45,7 +45,7 @@ $unityBundles = Join-Path $workspace "AssetBundles"
 $bundles = @(Get-ChildItem -Path $unityBundles -Filter "dredger_t4_game_*" -File | Where-Object { $_.Extension -ne ".manifest" })
 if ($bundles.Count -ne 1) { throw "Expected exactly one dredger AssetBundle, found $($bundles.Count)" }
 # Landfill depot visuals (DepotBundleBuild): yard module, depot extras, empty yard crane.
-foreach ($prefix in @("landfillyard_", "landfilldepotextras_", "yardcrane_", "icons_")) {
+foreach ($prefix in @("landfillyard_", "landfilldepotextras_", "yardcrane_", "icons_", "dredger_t4_h2_game_")) {
     $found = @(Get-ChildItem -Path $unityBundles -Filter "$prefix*" -File | Where-Object { $_.Extension -ne ".manifest" })
     if ($found.Count -ne 1) { throw "Expected exactly one $prefix* AssetBundle, found $($found.Count)" }
     $bundles += $found[0]

@@ -80,12 +80,12 @@
 		"Detenido: no se pudo alcanzar una posición de vertido (vuelve a cargar la partida para reintentarlo)."
 	],
 	[
-		"LandfillShip.DieselEmpty",
-		"Diésel agotado; volviendo al depósito de relleno para repostar."
+		"LandfillShip.FuelEmpty",
+		"Combustible agotado; volviendo al depósito de relleno para repostar."
 	],
 	[
-		"LandfillShip.DieselLow",
-		"Reserva de diésel baja ({0}/{1}); volviendo al depósito de relleno para repostar."
+		"LandfillShip.FuelLow",
+		"Reserva de combustible baja ({0}/{1}); volviendo al depósito de relleno para repostar."
 	],
 	[
 		"LandfillShip.ZoneReservedBy",

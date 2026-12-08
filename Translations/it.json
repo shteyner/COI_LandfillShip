@@ -80,12 +80,12 @@
 		"Fermo: impossibile raggiungere una posizione di scarico (ricarica il salvataggio per riprovare)."
 	],
 	[
-		"LandfillShip.DieselEmpty",
-		"Diesel esaurito; ritorno al deposito di colmata per il rifornimento."
+		"LandfillShip.FuelEmpty",
+		"Carburante esaurito; ritorno al deposito di colmata per il rifornimento."
 	],
 	[
-		"LandfillShip.DieselLow",
-		"Riserva di diesel bassa ({0}/{1}); ritorno al deposito di colmata per il rifornimento."
+		"LandfillShip.FuelLow",
+		"Riserva di carburante bassa ({0}/{1}); ritorno al deposito di colmata per il rifornimento."
 	],
 	[
 		"LandfillShip.ZoneReservedBy",

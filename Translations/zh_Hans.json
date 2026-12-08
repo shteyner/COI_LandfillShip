@@ -80,12 +80,12 @@
 		"已停止：无法到达可倾倒的位置（重新加载存档以重试）。"
 	],
 	[
-		"LandfillShip.DieselEmpty",
-		"柴油耗尽；返回填海港加油。"
+		"LandfillShip.FuelEmpty",
+		"燃料耗尽；返回填海港加油。"
 	],
 	[
-		"LandfillShip.DieselLow",
-		"柴油储备不足（{0}/{1}）；返回填海港加油。"
+		"LandfillShip.FuelLow",
+		"燃料储备不足（{0}/{1}）；返回填海港加油。"
 	],
 	[
 		"LandfillShip.ZoneReservedBy",

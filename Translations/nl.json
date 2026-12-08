@@ -80,12 +80,12 @@
 		"Gestopt: kon geen positie bereiken om te storten (laad het spel opnieuw om het opnieuw te proberen)."
 	],
 	[
-		"LandfillShip.DieselEmpty",
-		"Diesel op; terug naar het opspuitdepot om te tanken."
+		"LandfillShip.FuelEmpty",
+		"Brandstof op; terug naar het opspuitdepot om te tanken."
 	],
 	[
-		"LandfillShip.DieselLow",
-		"Weinig diesel ({0}/{1}); terug naar het opspuitdepot om te tanken."
+		"LandfillShip.FuelLow",
+		"Weinig brandstof ({0}/{1}); terug naar het opspuitdepot om te tanken."
 	],
 	[
 		"LandfillShip.ZoneReservedBy",

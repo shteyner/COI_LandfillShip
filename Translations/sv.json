@@ -80,12 +80,12 @@
 		"Stoppad: kunde inte nå en position att tippa från (läs in sparningen igen för att försöka på nytt)."
 	],
 	[
-		"LandfillShip.DieselEmpty",
-		"Dieseln är slut; återvänder till utfyllnadsdepån för att tanka."
+		"LandfillShip.FuelEmpty",
+		"Bränslet är slut; återvänder till utfyllnadsdepån för att tanka."
 	],
 	[
-		"LandfillShip.DieselLow",
-		"Låg dieselreserv ({0}/{1}); återvänder till utfyllnadsdepån för att tanka."
+		"LandfillShip.FuelLow",
+		"Låg bränslereserv ({0}/{1}); återvänder till utfyllnadsdepån för att tanka."
 	],
 	[
 		"LandfillShip.ZoneReservedBy",

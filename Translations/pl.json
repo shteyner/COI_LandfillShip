@@ -80,12 +80,12 @@
 		"Zatrzymano: nie można dotrzeć do pozycji wysypu (wczytaj zapis ponownie, aby spróbować jeszcze raz)."
 	],
 	[
-		"LandfillShip.DieselEmpty",
-		"Wyczerpano olej napędowy; powrót do portu zasypowego po paliwo."
+		"LandfillShip.FuelEmpty",
+		"Wyczerpano paliwo; powrót do portu zasypowego po paliwo."
 	],
 	[
-		"LandfillShip.DieselLow",
-		"Niski zapas oleju napędowego ({0}/{1}); powrót do portu zasypowego po paliwo."
+		"LandfillShip.FuelLow",
+		"Niski zapas paliwa ({0}/{1}); powrót do portu zasypowego po paliwo."
 	],
 	[
 		"LandfillShip.ZoneReservedBy",

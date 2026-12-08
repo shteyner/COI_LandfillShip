@@ -80,12 +80,12 @@
 		"Angehalten: Keine Position zum Verkippen erreichbar (Spielstand neu laden, um es erneut zu versuchen)."
 	],
 	[
-		"LandfillShip.DieselEmpty",
-		"Diesel aufgebraucht; kehre zum Betanken zum Landgewinnungsdepot zurück."
+		"LandfillShip.FuelEmpty",
+		"Treibstoff aufgebraucht; kehre zum Betanken zum Landgewinnungsdepot zurück."
 	],
 	[
-		"LandfillShip.DieselLow",
-		"Geringer Dieselvorrat ({0}/{1}); kehre zum Betanken zum Landgewinnungsdepot zurück."
+		"LandfillShip.FuelLow",
+		"Geringer Treibstoffvorrat ({0}/{1}); kehre zum Betanken zum Landgewinnungsdepot zurück."
 	],
 	[
 		"LandfillShip.ZoneReservedBy",

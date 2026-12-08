@@ -80,12 +80,12 @@
 		"Parado: não foi possível alcançar uma posição de despejo (recarregue o jogo salvo para tentar novamente)."
 	],
 	[
-		"LandfillShip.DieselEmpty",
-		"Diesel esgotado; voltando ao depósito de aterro para reabastecer."
+		"LandfillShip.FuelEmpty",
+		"Combustível esgotado; voltando ao depósito de aterro para reabastecer."
 	],
 	[
-		"LandfillShip.DieselLow",
-		"Reserva de diesel baixa ({0}/{1}); voltando ao depósito de aterro para reabastecer."
+		"LandfillShip.FuelLow",
+		"Reserva de combustível baixa ({0}/{1}); voltando ao depósito de aterro para reabastecer."
 	],
 	[
 		"LandfillShip.ZoneReservedBy",

@@ -80,12 +80,12 @@
 		"Zastaveno: nelze dosáhnout pozice pro vysypávání (načtěte uloženou hru znovu a zkuste to znovu)."
 	],
 	[
-		"LandfillShip.DieselEmpty",
-		"Nafta došla; návrat do zavážecího depa k doplnění paliva."
+		"LandfillShip.FuelEmpty",
+		"Palivo došlo; návrat do zavážecího depa k doplnění paliva."
 	],
 	[
-		"LandfillShip.DieselLow",
-		"Nízká zásoba nafty ({0}/{1}); návrat do zavážecího depa k doplnění paliva."
+		"LandfillShip.FuelLow",
+		"Nízká zásoba paliva ({0}/{1}); návrat do zavážecího depa k doplnění paliva."
 	],
 	[
 		"LandfillShip.ZoneReservedBy",

@@ -80,12 +80,12 @@
 		"Aturat: no s'ha pogut arribar a una posició d'abocament (torna a carregar la partida per reintentar-ho)."
 	],
 	[
-		"LandfillShip.DieselEmpty",
-		"Gasoil esgotat; tornant al moll de rebliment per repostar."
+		"LandfillShip.FuelEmpty",
+		"Combustible esgotat; tornant al moll de rebliment per repostar."
 	],
 	[
-		"LandfillShip.DieselLow",
-		"Reserva de gasoil baixa ({0}/{1}); tornant al moll de rebliment per repostar."
+		"LandfillShip.FuelLow",
+		"Reserva de combustible baixa ({0}/{1}); tornant al moll de rebliment per repostar."
 	],
 	[
 		"LandfillShip.ZoneReservedBy",
